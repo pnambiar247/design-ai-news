@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "d1b58b93cf1ac0f5",
+      "title": "Anthropic launches Claude Design: AI that creates prototypes and presentations at the click of a button",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQjV4YmtqWVZhUFBLVXV2c1dSanUzRG52d2JibnFES05RZzRncWMtOGIwS2dnS0NqTUFQY2pqNnpwLVJVQ09MaXVyemJZN3BJSXowUVotWlpnZURwU0hfQ0pZNEF3a2gwbXloeDMyVXBJeGxjLUhKVlBiNFZ2em9pQTJJengzZ3ptMFJGU3JwMmZlWnBJRHdELTBLTVJocndKNmUtbU9mdWU2TWw2N01CNTlZeDVmc29mZ3BWMU11WmxSSHlhbmhpVUtYRC10VnB2c3JvUExueFRubGxJVjJ5OTUwbi1FaUU0?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQjV4YmtqWVZhUFBLVXV2c1dSanUzRG52d2JibnFES05RZzRncWMtOGIwS2dnS0NqTUFQY2pqNnpwLVJVQ09MaXVyemJZN3BJSXowUVotWlpnZURwU0hfQ0pZNEF3a2gwbXloeDMyVXBJeGxjLUhKVlBiNFZ2em9pQTJJengzZ3ptMFJGU3JwMmZlWnBJRHdELTBLTVJocndKNmUtbU9mdWU2TW",
+      "source": "آي-فون إسلام",
+      "beat": "AI Prototyping",
+      "publishedDate": "2026-12-06T17:38:54.000Z",
+      "category": "tools"
+    },
+    {
+      "id": "af2370f5a1a40612",
+      "title": "This iPad drawing app is AI-free and made me forget about Procreate",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNHBJX3lJeVF1MGZtc1BPSU9oTE82WjVpSVp2dHNseUtWNG5wWEZnUGxpNXVVSlNPWEptcFJuV0tWZFk5NHg3WkZQOFBablcyR3JNUmt1cUMtdUJENUtwR01Fams0QS1hUzJkZTM2dkNPZU8xSTNNdEhiWWFOZTFJRVNTT2JfSVlKWDV2TzBNeFdIMWFTU3N0RzMyZTVtc3lkLTNGaThfSkM4dGRhajJaNzRudzhMSFhyckVOeVItaEE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNHBJX3lJeVF1MGZtc1BPSU9oTE82WjVpSVp2dHNseUtWNG5wWEZnUGxpNXVVSlNPWEptcFJuV0tWZFk5NHg3WkZQOFBablcyR3JNUmt1cUMtdUJENUtwR01Fams0QS1hUzJkZTM2dkNPZU8xSTNNdEhiWWFOZTFJRVNTT2JfSVlKWDV2TzBNeFdIMWFTU3N0RzMyZTVtc3lkLTNGaThfSkM4dG",
+      "source": "Creative Bloq",
+      "beat": "AI Illustration",
+      "publishedDate": "2026-12-06T14:00:00.000Z",
+      "category": "ux"
+    },
+    {
+      "id": "33b15c55bd7e7bd9",
+      "title": "Buying AI Citation Coverage: How Brands Choose Publishers AI Systems Trust",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMVVmd2lmWlUwaE16MUpEeEVKbTBKSFpxSWdteGFzUDRQTVF1TG9JRTBXNmxTeFR3VE1SLVV3VGVSQmFIc3hUMFphUzVwWTh0V0Iwb0Z2X3NtM1ZrclRZcmJVUzQwdGlCV0YzdDJPMFZYcndfd29HYVFJZFhCNTFLWmRheXN5dw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQMVVmd2lmWlUwaE16MUpEeEVKbTBKSFpxSWdteGFzUDRQTVF1TG9JRTBXNmxTeFR3VE1SLVV3VGVSQmFIc3hUMFphUzVwWTh0V0Iwb0Z2X3NtM1ZrclRZcmJVUzQwdGlCV0YzdDJPMFZYcndfd29HYVFJZFhCNTFLWmRheXN5dw?oc=5\" target=\"_blank\">Buying AI Citation Covera",
+      "source": "stupidDOPE",
+      "beat": "AI Style Guide",
+      "publishedDate": "2026-12-06T12:49:38.000Z",
+      "category": "tools"
+    },
+    {
       "id": "b390e2f9232aa9a6",
       "title": "Baidu open-sources Unlimited SVG, a 3B model that turns images into SVG",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY3l1dzR5c3c3dWhsWTRxOFBGUEwzcEFQWXBKYXd5aXZsQndKTVNyclFvX0lsMjFYMVhXQTRSU1pLcGtmNnBJVHpTb3puNGhZV3h2ZjlxS3FZb0xUSHhSNHMwSmhfemE4Z3Z3Ti16a3k5SGNnWkVibkFRb19zQ1JxRjI2Y3RxWDBzeUpveGh6QXJ5WUlkM0E?oc=5",
@@ -41,24 +71,14 @@
       "category": "ui"
     },
     {
-      "id": "d1b58b93cf1ac0f5",
-      "title": "Anthropic launches Claude Design: AI that creates prototypes and presentations at the click of a button",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQjV4YmtqWVZhUFBLVXV2c1dSanUzRG52d2JibnFES05RZzRncWMtOGIwS2dnS0NqTUFQY2pqNnpwLVJVQ09MaXVyemJZN3BJSXowUVotWlpnZURwU0hfQ0pZNEF3a2gwbXloeDMyVXBJeGxjLUhKVlBiNFZ2em9pQTJJengzZ3ptMFJGU3JwMmZlWnBJRHdELTBLTVJocndKNmUtbU9mdWU2TWw2N01CNTlZeDVmc29mZ3BWMU11WmxSSHlhbmhpVUtYRC10VnB2c3JvUExueFRubGxJVjJ5OTUwbi1FaUU0?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQjV4YmtqWVZhUFBLVXV2c1dSanUzRG52d2JibnFES05RZzRncWMtOGIwS2dnS0NqTUFQY2pqNnpwLVJVQ09MaXVyemJZN3BJSXowUVotWlpnZURwU0hfQ0pZNEF3a2gwbXloeDMyVXBJeGxjLUhKVlBiNFZ2em9pQTJJengzZ3ptMFJGU3JwMmZlWnBJRHdELTBLTVJocndKNmUtbU9mdWU2TW",
-      "source": "آي-فون إسلام",
-      "beat": "AI Prototyping",
-      "publishedDate": "2026-12-05T17:40:49.000Z",
-      "category": "tools"
-    },
-    {
-      "id": "f44ac893c9788bfe",
-      "title": "7 Best AI Logo Generators in 2026",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95cElqaGd6MTdLc2h1TWZnS3doOVBjMHFSSFJDSEtZYTZtaHpGRU00ZHpyZmc3ZFJhUFZqVWN1T0FOUzZaMUozX3pTblYzekFNaUloSlo1ZHhVZGk5V3FF?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE95cElqaGd6MTdLc2h1TWZnS3doOVBjMHFSSFJDSEtZYTZtaHpGRU00ZHpyZmc3ZFJhUFZqVWN1T0FOUzZaMUozX3pTblYzekFNaUloSlo1ZHhVZGk5V3FF?oc=5\" target=\"_blank\">7 Best AI Logo Generators in 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SSBCrack",
-      "source": "SSBCrack",
+      "id": "3fea0e0f111b5d06",
+      "title": "Recraft ChatGPT Plugin Guide Details SVG Tests",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94RHlXMEc2N0RzdjB3MG5WTWh6WWZjZENqYVNwY1lJNk8tUzFDYnFiZGV5dDMwLURmUnJOekV2SmNpZkRmX2hCdVZBWFUyVWlzVVJmZlhOdDZlZXZXWEdFMHBTWDJ1OWFLNHlhaTg1YjZueHNvMExwNVJYTGU?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE94RHlXMEc2N0RzdjB3MG5WTWh6WWZjZENqYVNwY1lJNk8tUzFDYnFiZGV5dDMwLURmUnJOekV2SmNpZkRmX2hCdVZBWFUyVWlzVVJmZlhOdDZlZXZXWEdFMHBTWDJ1OWFLNHlhaTg1YjZueHNvMExwNVJYTGU?oc=5\" target=\"_blank\">Recraft ChatGPT Plugin Guide Details SVG",
+      "source": "remio",
       "beat": "AI Icon Design",
-      "publishedDate": "2026-12-05T15:50:45.000Z",
-      "category": "ui"
+      "publishedDate": "2026-12-04T22:44:24.000Z",
+      "category": "tools"
     },
     {
       "id": "8e7831fc6c67b44d",
@@ -78,6 +98,16 @@
       "source": "Personnel Today",
       "beat": "AI Design Systems",
       "publishedDate": "2026-12-04T11:57:00.000Z",
+      "category": "tools"
+    },
+    {
+      "id": "5da6006ff340d1c4",
+      "title": "How to Use MCP With Enterprise Design Systems",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MTXJ2cnhCeXRLc053X0lhUTd4NDVkMmhSemxwZC1GanBiZzhFcEU0UHFjZzQtVUNUNE5nY1c2ejBlZlkwWWF3Y01IMFBLcjhBRGlSeFBwX3RMcXpNZk5MTWwtdURHT1cwQUc2UFJxcWdDX2dRcXhF?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9MTXJ2cnhCeXRLc053X0lhUTd4NDVkMmhSemxwZC1GanBiZzhFcEU0UHFjZzQtVUNUNE5nY1c2ejBlZlkwWWF3Y01IMFBLcjhBRGlSeFBwX3RMcXpNZk5MTWwtdURHT1cwQUc2UFJxcWdDX2dRcXhF?oc=5\" target=\"_blank\">How to Use MCP With Enterprise Design Systems</",
+      "source": "HackerNoon",
+      "beat": "AI Design Systems",
+      "publishedDate": "2026-12-04T11:25:22.000Z",
       "category": "tools"
     },
     {
@@ -301,14 +331,14 @@
       "category": "tools"
     },
     {
-      "id": "494f69f490ce7b5a",
-      "title": "ChatGPT Images: How To Use the ChatGPT Image Generator",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85VmNqbXA3dHpfdC10VHI1a0dubDlQUmhaMWxvWFVrbU42elUzSWRIMXZjOEw3azE4NWMyV1pZZXVjMkduTWczd01fVzV4aHZWd3Y0Q21nMzVubzdZU1I3RTVwWlk2QQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE85VmNqbXA3dHpfdC10VHI1a0dubDlQUmhaMWxvWFVrbU42elUzSWRIMXZjOEw3azE4NWMyV1pZZXVjMkduTWczd01fVzV4aHZWd3Y0Q21nMzVubzdZU1I3RTVwWlk2QQ?oc=5\" target=\"_blank\">ChatGPT Images: How To Use the ChatGPT Image Generator</a>&nbsp;&nbsp",
+      "id": "a39096670734a2ca",
+      "title": "ChatGPT Images: How To Use the ChatGPT Image Generator (2026)",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41UXJra3o4STRJNWZXb09rY3I3MGRHOEhINmdmX3ljSGZoRm42bElLd3RHcFE1UU5NY2s5YzkxbDBid3Qxam1hOWdpWG14ekJiX2duT0dBYVRXSUlKc21UcTdn?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE41UXJra3o4STRJNWZXb09rY3I3MGRHOEhINmdmX3ljSGZoRm42bElLd3RHcFE1UU5NY2s5YzkxbDBid3Qxam1hOWdpWG14ekJiX2duT0dBYVRXSUlKc21UcTdn?oc=5\" target=\"_blank\">ChatGPT Images: How To Use the ChatGPT Image Generator (2026)</a>&nbsp;&nbs",
       "source": "Shopify",
       "beat": "AI Marketing Design",
       "publishedDate": "2026-12-01T08:00:00.000Z",
-      "category": "ai-tools"
+      "category": "ux"
     },
     {
       "id": "67e02de3ff89105e",
@@ -361,16 +391,6 @@
       "category": "ux"
     },
     {
-      "id": "c77ff0e7a6e4266d",
-      "title": "What Is DALL-E? How It Worked and What Replaced It in 2026",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1RbUxtU3ptYzZ2Zk5xc01WV0Q5TmFSQXduZW16UEdHMW16Q3BHXzEwRmd4ZTdVUm9KT1N4MEtUb0JSXzNRaGRJcU8zaw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE1RbUxtU3ptYzZ2Zk5xc01WV0Q5TmFSQXduZW16UEdHMW16Q3BHXzEwRmd4ZTdVUm9KT1N4MEtUb0JSXzNRaGRJcU8zaw?oc=5\" target=\"_blank\">What Is DALL-E? How It Worked and What Replaced It in 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Shopify</",
-      "source": "Shopify",
-      "beat": "DALL-E Design",
-      "publishedDate": "2026-11-30T08:00:00.000Z",
-      "category": "ux"
-    },
-    {
       "id": "9b999655dade08ca",
       "title": "18 High-Income Skills to Learn in 2027",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HdW83Rk9uMHlKRE1kOHZQLXg3YTN1S3M0T2ozNTJvSUF0Qm5fX1ZRSy10VkM4XzIwLTZUTUpQWGFFaUdPZ3h0bGZUaThDNkN6eW82OGRZSzRScmJxVUFjQjd3?oc=5",
@@ -385,6 +405,16 @@
       "title": "9 Essential Skills for UX Designers in 2027",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9od2swX2lyUjNPc3FuWlFDZEoyUURHOHFJVDFndVZBUjYxM0p1bEFMOXlaRGlNd3FHY2t6TDEtNVc5V3p5OENJaHlaSENOaGRVcDFqQXdsODBnNWdHWDFZdVFFWDllaDlYbTJJUVY4Q19HN0ZHblEtM0N3?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9od2swX2lyUjNPc3FuWlFDZEoyUURHOHFJVDFndVZBUjYxM0p1bEFMOXlaRGlNd3FHY2t6TDEtNVc5V3p5OENJaHlaSENOaGRVcDFqQXdsODBnNWdHWDFZdVFFWDllaDlYbTJJUVY4Q19HN0ZHblEtM0N3?oc=5\" target=\"_blank\">9 Essential Skills for UX Designers in 2027",
+      "source": "Coursera",
+      "beat": "AI Wireframing",
+      "publishedDate": "2026-11-30T08:00:00.000Z",
+      "category": "tools"
+    },
+    {
+      "id": "277b24d0208c217f",
+      "title": "9 Essential Skills for UX Designers in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90MFhpajhCZEcySkpWVWNDQU5hNTZHRHpHWUZ5dGg4MndGdEd6eTZid3U1YWV2cGduRkdjMlZjMzhYdkdPaU9xTUw5QUxFc0Q4dHB3QVNJdjY2WnlvWWpVTzc5Ry1BRXpIV3N0YktybFhDY18zRHJNME93?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE90MFhpajhCZEcySkpWVWNDQU5hNTZHRHpHWUZ5dGg4MndGdEd6eTZid3U1YWV2cGduRkdjMlZjMzhYdkdPaU9xTUw5QUxFc0Q4dHB3QVNJdjY2WnlvWWpVTzc5Ry1BRXpIV3N0YktybFhDY18zRHJNME93?oc=5\" target=\"_blank\">9 Essential Skills for UX Designers in 2027",
       "source": "Coursera",
       "beat": "AI User Testing",
       "publishedDate": "2026-11-30T08:00:00.000Z",
@@ -551,16 +581,6 @@
       "category": "ui"
     },
     {
-      "id": "dc1f3c6d0d49804d",
-      "title": "What UX Tasks Will AI Be Able to Do, and When?",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hS3hEZExhTXFyWUN5YnhYbFBTN1RzelpqM1VOeE1JTFZmeHJfZFF5cXp6ajBHWC1sNEZuSHZSa2lhNFNjdElYX2pGOHN4WEk3cEctc3J1TjdSU2dlMkdtY3Q1dnNpMHdkUlE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1hS3hEZExhTXFyWUN5YnhYbFBTN1RzelpqM1VOeE1JTFZmeHJfZFF5cXp6ajBHWC1sNEZuSHZSa2lhNFNjdElYX2pGOHN4WEk3cEctc3J1TjdSU2dlMkdtY3Q1dnNpMHdkUlE?oc=5\" target=\"_blank\">What UX Tasks Will AI Be Able to Do, and When?</a>&nbsp;&nbsp;<f",
-      "source": "Jakob Nielsen on UX",
-      "beat": "AI User Testing",
-      "publishedDate": "2026-11-25T12:21:07.000Z",
-      "category": "ux"
-    },
-    {
       "id": "25d4d8d9d6508a9f",
       "title": "Best AI Image Generators of 2026: These Are the Ones Actually Worth Your Time and Money",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZNWxfdUZFQ1lfVF93UUVIYlVucmJoMWRpQUw4Mm1mazFUM24tRVk0S0pfUkg3SDd0T0ZvYjZ1UlJkWGUyNGk5OGJhM2JLNjZENy04OGpoQXVKT1BZbmdVZ3F5c2hIQ1ZNb3VGTnZMRXlTYUREblRfcEc2LWw1QQ?oc=5",
@@ -577,6 +597,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBJMmdZVVBsT1NPWjkya1RhVnkydkJ3bG11UW5TNXZCT2t6cUFKYUNWeDN2STI2Ym5oRGhQWUg1a0xUZzI0dUZIUF9vM0lDRUpRdGpMVXlOdldTSWtwM3UtbVZuLXZCWGhSN0VnbzJZdmNEYU5GY3VR?oc=5\" target=\"_blank\">Top Website Statistics For 2026</a>&nbsp;&nbsp;",
       "source": "Forbes",
       "beat": "AI UX Design",
+      "publishedDate": "2026-11-25T08:00:00.000Z",
+      "category": "ux"
+    },
+    {
+      "id": "dc1f3c6d0d49804d",
+      "title": "What UX Tasks Will AI Be Able to Do, and When?",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hS3hEZExhTXFyWUN5YnhYbFBTN1RzelpqM1VOeE1JTFZmeHJfZFF5cXp6ajBHWC1sNEZuSHZSa2lhNFNjdElYX2pGOHN4WEk3cEctc3J1TjdSU2dlMkdtY3Q1dnNpMHdkUlE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1hS3hEZExhTXFyWUN5YnhYbFBTN1RzelpqM1VOeE1JTFZmeHJfZFF5cXp6ajBHWC1sNEZuSHZSa2lhNFNjdElYX2pGOHN4WEk3cEctc3J1TjdSU2dlMkdtY3Q1dnNpMHdkUlE?oc=5\" target=\"_blank\">What UX Tasks Will AI Be Able to Do, and When?</a>&nbsp;&nbsp;<f",
+      "source": "Jakob Nielsen on UX",
+      "beat": "AI User Testing",
       "publishedDate": "2026-11-25T08:00:00.000Z",
       "category": "ux"
     },
@@ -751,12 +781,12 @@
       "category": "tools"
     },
     {
-      "id": "4c23d08e2cc3c9af",
-      "title": "Best AI Presentation Generators in 2026: Tested on PDFs, Reports and Spreadsheets",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObE51TVQtMUJJS2xwSEtJYlNYRXREdWRBYU1LQkhHc1ViSW44eVlBRTZEeEMxc2dnS0llM2RHOVpKVUJvREdzbk44UWt5NnVmNW5tWTJ1cFk4Wl8xUWMxVldXdWIxbUdCZm43eTVEVlZGMTA0a2lWZnVTcjlNWjFEenNCWFk5cHF0ZlZTLUZ5Nk5jbTVPa1E2c0R4MC15NWhaWU9Caw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxObE51TVQtMUJJS2xwSEtJYlNYRXREdWRBYU1LQkhHc1ViSW44eVlBRTZEeEMxc2dnS0llM2RHOVpKVUJvREdzbk44UWt5NnVmNW5tWTJ1cFk4Wl8xUWMxVldXdWIxbUdCZm43eTVEVlZGMTA0a2lWZnVTcjlNWjFEenNCWFk5cHF0ZlZTLUZ5Nk5jbTVPa1E2c0R4MC15NWhaWU9Caw?oc=5\" t",
-      "source": "Alphr",
-      "beat": "AI Web Design",
+      "id": "f9e389f1bc8302ae",
+      "title": "Ideogram 4.6: Native 4K Editing, #1 Claim Checked (2026)",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaXgzMFlneWV2YjIwRzZucnBKUWNSVlVfQzlrenQ4SXlSY0VTbjd3aGkyVnFjOXRxS2hJNnc0ZEFBQlBGYW9DaDJYaV9qd0FlN0dLR2puTUxJYmVDWFd3cWE1bjFObHI4TWdOYWU1b0xiYmhJd1ItR3FxUGpSRTNId0VEamN1MWlXMWxKUE9zUjVDdw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNaXgzMFlneWV2YjIwRzZucnBKUWNSVlVfQzlrenQ4SXlSY0VTbjd3aGkyVnFjOXRxS2hJNnc0ZEFBQlBGYW9DaDJYaV9qd0FlN0dLR2puTUxJYmVDWFd3cWE1bjFObHI4TWdOYWU1b0xiYmhJd1ItR3FxUGpSRTNId0VEamN1MWlXMWxKUE9zUjVDdw?oc=5\" target=\"_blank\">Ideogram ",
+      "source": "explainx.ai",
+      "beat": "Ideogram AI",
       "publishedDate": "2026-11-19T08:00:00.000Z",
       "category": "ux"
     },
@@ -768,16 +798,6 @@
       "source": "OpenTools",
       "beat": "AI Typography",
       "publishedDate": "2026-11-19T04:34:50.000Z",
-      "category": "ux"
-    },
-    {
-      "id": "f9e389f1bc8302ae",
-      "title": "Ideogram 4.6: Native 4K Editing, #1 Claim Checked (2026)",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaXgzMFlneWV2YjIwRzZucnBKUWNSVlVfQzlrenQ4SXlSY0VTbjd3aGkyVnFjOXRxS2hJNnc0ZEFBQlBGYW9DaDJYaV9qd0FlN0dLR2puTUxJYmVDWFd3cWE1bjFObHI4TWdOYWU1b0xiYmhJd1ItR3FxUGpSRTNId0VEamN1MWlXMWxKUE9zUjVDdw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNaXgzMFlneWV2YjIwRzZucnBKUWNSVlVfQzlrenQ4SXlSY0VTbjd3aGkyVnFjOXRxS2hJNnc0ZEFBQlBGYW9DaDJYaV9qd0FlN0dLR2puTUxJYmVDWFd3cWE1bjFObHI4TWdOYWU1b0xiYmhJd1ItR3FxUGpSRTNId0VEamN1MWlXMWxKUE9zUjVDdw?oc=5\" target=\"_blank\">Ideogram ",
-      "source": "explainx.ai",
-      "beat": "Ideogram AI",
-      "publishedDate": "2026-11-19T00:00:00.000Z",
       "category": "ux"
     },
     {
@@ -859,6 +879,16 @@
       "beat": "Ideogram AI",
       "publishedDate": "2026-11-17T10:25:28.000Z",
       "category": "ux"
+    },
+    {
+      "id": "da87e9112f810cae",
+      "title": "The 14 Best Bed Frames, According To Our Editors’ Hands-On Testing",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNM1Z2T3Z5M3ZDd1BNdFRjMERIY0VNWldpdE4xdy1yT2tReEhsSDFHck1HaVg0SGVKRTFEb1l1NUNDX1pldXl0cUpxSy1ZRWJFSHg5VnJFcEVSOTlTSjFvOFpUN1prZlVFYVVaajRDempkeHFCQ0tuUnJnTXBCQVN0UG9n?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNM1Z2T3Z5M3ZDd1BNdFRjMERIY0VNWldpdE4xdy1yT2tReEhsSDFHck1HaVg0SGVKRTFEb1l1NUNDX1pldXl0cUpxSy1ZRWJFSHg5VnJFcEVSOTlTSjFvOFpUN1prZlVFYVVaajRDempkeHFCQ0tuUnJnTXBCQVN0UG9n?oc=5\" target=\"_blank\">The 14 Best Bed Frames, Accordi",
+      "source": "Forbes",
+      "beat": "Framer AI",
+      "publishedDate": "2026-11-17T08:00:00.000Z",
+      "category": "tools"
     },
     {
       "id": "ea3382ca4d52c3db",
@@ -1021,6 +1051,16 @@
       "category": "ux"
     },
     {
+      "id": "442c8ddc3868208d",
+      "title": "Best AI Video Generator Tools for Content Creators in 2026",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVDdTa0s2ci1tRnhMcXlydWhIcTdVZnB6UnFqeFdweU1XZXdhZmtyQUtUWlpBQm01SzFQT0VKUjFUR2N1el8xQmJMaGRFYy16VnVxYmlPdXU4YzFDRjBIcEJ2ZjNBLUFBWVhjbzRkZXJRQ0JENnlmSmpuSWl6QXVjOWFoZTY0eUdMZlg2TEloSWVmZ193aVlSQkE0OTBxVTFJMUNEUzktb0lRTWk4SXc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNVDdTa0s2ci1tRnhMcXlydWhIcTdVZnB6UnFqeFdweU1XZXdhZmtyQUtUWlpBQm01SzFQT0VKUjFUR2N1el8xQmJMaGRFYy16VnVxYmlPdXU4YzFDRjBIcEJ2ZjNBLUFBWVhjbzRkZXJRQ0JENnlmSmpuSWl6QXVjOWFoZTY0eUdMZlg2TEloSWVmZ193aVlSQkE0OTBxVTFJMUNEUzktb0lRTW",
+      "source": "Luxury Travel Magazine",
+      "beat": "AI Video Design",
+      "publishedDate": "2026-11-12T18:15:50.000Z",
+      "category": "ux"
+    },
+    {
       "id": "28800b549cdb39cc",
       "title": "Adobe Firefly Expands as the AI Creative Studio, Bringing Adobe’s Trusted Creative Tools to Every Creator",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbDhMWVJpSmpuRlJGMTZtSW8ydExWczBuR3Y1WVd6VVB1U3R3Mm5IT3V4WDhqek5SSWRIeGJVTHZLZzRoUHc5Sk5seE53cUpJajRVZVJHdTQ1MnBZUnNBYjdRODVRemppN0lLWjhpVFVMbTNBWGczR1NkOUdUdFI3V2loRGMtMXN4X28tSEZoN2pCcWZTSjFLUmVPbjlQRWExaTFLNGtfTVo3MS1YcGNVTkNKazhzSFlwalpHektnMU8zNnEtZkNGNFNDQmFYTnNuQUdRcw?oc=5",
@@ -1136,6 +1176,16 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT2sxY1I0bjBKeVNyREFVZUNZM2pMdWNEWVctbzJfZGJwMjgwcUVzbm1FS2dmNENPelNhX2tGUTdMVGVfTk9KdHlOZGhiUDc1Sk5GOVVmcEExcE1jNUNmNURXT0NHMFE1ZEJGM1hmNjdLZ2I1OFdFaXBJeGtJb1BaNlpSRC1ZandsNjl1LUdLZVJBMHFrR3dLQ2cwZklYZ01hYXJzTUJLdi16UdIBrwFBVV95cUxOWWs5TWR4cG5EdXktWlc4bUtNTVlrWmlsYTFpYWlhTWoyTV8xMW5aM29NazQ5MUdPQUNCcV81WVpPcG51em82Y2F4NElRZDdCeGtoOS00VlZUSXBkRlllY09MUWhrR0hHUThrWTBvMFpjSGNDVVhIX2lIN0I4WU1nVDlpNXFrb2h2VGppR3dYQnVhNnNwN2FiazBLVFpUTjh1UVBUYmpxamJhQUhvM2hV?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT2sxY1I0bjBKeVNyREFVZUNZM2pMdWNEWVctbzJfZGJwMjgwcUVzbm1FS2dmNENPelNhX2tGUTdMVGVfTk9KdHlOZGhiUDc1Sk5GOVVmcEExcE1jNUNmNURXT0NHMFE1ZEJGM1hmNjdLZ2I1OFdFaXBJeGtJb1BaNlpSRC1ZandsNjl1LUdLZVJBMHFrR3dLQ2cwZklYZ01hYXJzTUJLdi16Ud",
       "source": "FoneArena.com",
+      "beat": "Adobe Firefly",
+      "publishedDate": "2026-11-11T08:00:00.000Z",
+      "category": "tools"
+    },
+    {
+      "id": "3193d831d8b571c7",
+      "title": "Adobe Brings AI Assistants to Photoshop and Premiere in Beta, Expands Firefly",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1otOVlQSVZTQ1lTOHp6bkkzTU9jV09tRFRZamFXbDE5bVhBcDVxZ3k3WE9xUFhzb3dyRk9memNfNC1FZmN5UWdSMmt4RGlfS1FRLVNxZWtnOWMyalQ2aFY4TDF4TTFZVC1TRTQ3emZIYWZuU2lJaWhsT3dUWmdTbDV3MlFkRFE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1otOVlQSVZTQ1lTOHp6bkkzTU9jV09tRFRZamFXbDE5bVhBcDVxZ3k3WE9xUFhzb3dyRk9memNfNC1FZmN5UWdSMmt4RGlfS1FRLVNxZWtnOWMyalQ2aFY4TDF4TTFZVC1TRTQ3emZIYWZuU2lJaWhsT3dUWmdTbDV3MlFkRFE?oc=5\" target=\"_blank\">Adobe Brings AI Assistan",
+      "source": "Technobezz",
       "beat": "Adobe Firefly",
       "publishedDate": "2026-11-11T08:00:00.000Z",
       "category": "tools"
@@ -1271,21 +1321,21 @@
       "category": "tools"
     },
     {
-      "id": "4cf22b9950d6b553",
-      "title": "Adobe announces new AI agents and creative tools across Firefly, Photoshop, Premiere and Creative Cloud",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPLU1LWThoUFM2NVZUdUZNQnpuSEl6WXR6c2lzNHFCMDE0cC04MG5IOHk4VmNFQlJNUDVQNjFDT1plVXlWNUJBNE1XdGVETVJVcnBYSVZqS0paWVZXbDJlSEhDWWRDM2lOVHJsX1dzMlNzYWVwUlBpbEZ3Sm5iVlVIbi1vUW9tVXotMTZnUm9Ub2lOVXlVMWFzSzdaY1RCd1U4TUg5c1l5Y19oRHl6dnNFOHFvU1BiTk5WcDd6NTRHczhhWFdmZTlDUlNZZGNYYk1nTlFUOFAwQUxFUFIySnpvUmV1WDdOQ2lBSjNQaTJaR0c1d2FCcFHSAfsBQVVfeXFMTWUtNjlJZDI1VWtkWURlMjZwZTlqcjdwZ2R3a0tqVHNlVHhpcVliTGVkN0dVSjZLck9HWGlkdlJQZ0FUZ181RUh2NFpFV18tZHFPdzc0VkwtalVqUXlTQVRyN0xSVXdTUGczc0hKY0Y4WEdBRklHc2d4SU1kWnM4aWdCNmgtc1gwc2ZOZjlDV0lweWFoTWRYVHBqQWNJWDRrTFRObHJUbUh1TV9IclE1d2pGZk1BZjJnNkxQMmxHb2tCQVI1NTBkaUtnTXFPTEJGRzBHcUg3X2FheDZ2dFpudEtmVXZrUzE3NFhZdWFIeVNSU0Y0UThJaDhKeVU?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxPLU1LWThoUFM2NVZUdUZNQnpuSEl6WXR6c2lzNHFCMDE0cC04MG5IOHk4VmNFQlJNUDVQNjFDT1plVXlWNUJBNE1XdGVETVJVcnBYSVZqS0paWVZXbDJlSEhDWWRDM2lOVHJsX1dzMlNzYWVwUlBpbEZ3Sm5iVlVIbi1vUW9tVXotMTZnUm9Ub2lOVXlVMWFzSzdaY1RCd1U4TUg5c1l5Y19oRH",
-      "source": "Moneycontrol.com",
-      "beat": "Adobe Firefly",
-      "publishedDate": "2026-11-10T08:00:00.000Z",
-      "category": "tools"
-    },
-    {
       "id": "3e90852321f1c11a",
       "title": "Adobe enhances Photoshop, Premiere, and Firefly with new AI features",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd2QxRW02Zm9jRGktVVB4SFVJc1ZGTEZqR0ZBQ0dzZTY4SVZvcEQyT2RiMFVCUDh3TVdobk4yS0YyZzRkREZpUHJYOUxRcjAzT3h4WE1LOFFrMklsaEVsOXFyVnFyaXRkQmNLeTByN2x3M0I0V2VWTTl1SlpDRVVXdEMxV0VWYUQtQ3BtcGNrQ0pPT2VZcnNHR096U1VlbHhD?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQd2QxRW02Zm9jRGktVVB4SFVJc1ZGTEZqR0ZBQ0dzZTY4SVZvcEQyT2RiMFVCUDh3TVdobk4yS0YyZzRkREZpUHJYOUxRcjAzT3h4WE1LOFFrMklsaEVsOXFyVnFyaXRkQmNLeTByN2x3M0I0V2VWTTl1SlpDRVVXdEMxV0VWYUQtQ3BtcGNrQ0pPT2VZcnNHR096U1VlbHhD?oc=5\" target=",
       "source": "entARABI",
+      "beat": "Adobe Firefly",
+      "publishedDate": "2026-11-10T08:00:00.000Z",
+      "category": "tools"
+    },
+    {
+      "id": "4cf22b9950d6b553",
+      "title": "Adobe announces new AI agents and creative tools across Firefly, Photoshop, Premiere and Creative Cloud",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPLU1LWThoUFM2NVZUdUZNQnpuSEl6WXR6c2lzNHFCMDE0cC04MG5IOHk4VmNFQlJNUDVQNjFDT1plVXlWNUJBNE1XdGVETVJVcnBYSVZqS0paWVZXbDJlSEhDWWRDM2lOVHJsX1dzMlNzYWVwUlBpbEZ3Sm5iVlVIbi1vUW9tVXotMTZnUm9Ub2lOVXlVMWFzSzdaY1RCd1U4TUg5c1l5Y19oRHl6dnNFOHFvU1BiTk5WcDd6NTRHczhhWFdmZTlDUlNZZGNYYk1nTlFUOFAwQUxFUFIySnpvUmV1WDdOQ2lBSjNQaTJaR0c1d2FCcFHSAfsBQVVfeXFMTWUtNjlJZDI1VWtkWURlMjZwZTlqcjdwZ2R3a0tqVHNlVHhpcVliTGVkN0dVSjZLck9HWGlkdlJQZ0FUZ181RUh2NFpFV18tZHFPdzc0VkwtalVqUXlTQVRyN0xSVXdTUGczc0hKY0Y4WEdBRklHc2d4SU1kWnM4aWdCNmgtc1gwc2ZOZjlDV0lweWFoTWRYVHBqQWNJWDRrTFRObHJUbUh1TV9IclE1d2pGZk1BZjJnNkxQMmxHb2tCQVI1NTBkaUtnTXFPTEJGRzBHcUg3X2FheDZ2dFpudEtmVXZrUzE3NFhZdWFIeVNSU0Y0UThJaDhKeVU?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxPLU1LWThoUFM2NVZUdUZNQnpuSEl6WXR6c2lzNHFCMDE0cC04MG5IOHk4VmNFQlJNUDVQNjFDT1plVXlWNUJBNE1XdGVETVJVcnBYSVZqS0paWVZXbDJlSEhDWWRDM2lOVHJsX1dzMlNzYWVwUlBpbEZ3Sm5iVlVIbi1vUW9tVXotMTZnUm9Ub2lOVXlVMWFzSzdaY1RCd1U4TUg5c1l5Y19oRH",
+      "source": "Moneycontrol.com",
       "beat": "Adobe Firefly",
       "publishedDate": "2026-11-10T08:00:00.000Z",
       "category": "tools"
@@ -1691,16 +1741,6 @@
       "category": "tools"
     },
     {
-      "id": "e389b9ae05ffd6f4",
-      "title": "Dream Construction AI Launches With $17M to Automate Building Design",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2hoMEhteFQ3b1FOYmc2ajMtUEZhelpjWjM2bFpYOXpEOWQwbWFSTmJvV1h3ejQtYmo5Tl9PQUw5WXVSM1k3V0V6ZzZVOUpiZHhOOEpsUEpoaGVMdExoTEhWZE1COE5FVnNwREkwT005SEZXZ0lrQVpkWUMxem9zOGJVM0ZiTUdER1NqT0tMQVZyUU83N0UwMg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2hoMEhteFQ3b1FOYmc2ajMtUEZhelpjWjM2bFpYOXpEOWQwbWFSTmJvV1h3ejQtYmo5Tl9PQUw5WXVSM1k3V0V6ZzZVOUpiZHhOOEpsUEpoaGVMdExoTEhWZE1COE5FVnNwREkwT005SEZXZ0lrQVpkWUMxem9zOGJVM0ZiTUdER1NqT0tMQVZyUU83N0UwMg?oc=5\" target=\"_blank\">D",
-      "source": "remio",
-      "beat": "Notion AI Design",
-      "publishedDate": "2026-10-30T07:00:00.000Z",
-      "category": "ux"
-    },
-    {
       "id": "03ed80ceaf573de7",
       "title": "🔥 Black Friday &amp; Cyber Monday Website Builder Sale 2026: Deals from $1.00/month 🔥",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSMlEyTzBpNlZFMDNKSFlIOG9nMGJVRjV1RzRJX1RPNm8td242YVNHVVRhaUV5c0pLQ1h5MGNvZ2VEd2hTRC13LS15Q3NPTG42ZFJfVmVmVTBLQlhrYXZlRkJ2UFZsaW9VS1l6VDF2S1gxRXBVTlhVX3p2UQ?oc=5",
@@ -2091,16 +2131,6 @@
       "category": "tools"
     },
     {
-      "id": "9e2cb4d0571e51c8",
-      "title": "Even designers are now using AI to code Windows 11, and Microsoft says “we’re only getting started”",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZDdGcDdpeWd4NzR4UzRPa2R6eEZDbnhZUmhNQXZFX2hkRTF4bTlIeVo5bmQtYmFqT2oyYWpXVTF4QmlLVmsyWjNLR203a2RyVTFyXzhpU01UbW52U0xOblN0Z2VYZW43MDhWaWRaNVdlc1d4SEo1UUFsMEstN1BjeEZIY24wR2pUQkczb3hnaFBzcy1fVWNhaHRnTUp3dUZzX2twXzVabEFPTW1TWk5lLVBxRDdDbUFYN1NiMUZrbTdkdWM2bWtTWE1STmlnRkV3Nm9j?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZDdGcDdpeWd4NzR4UzRPa2R6eEZDbnhZUmhNQXZFX2hkRTF4bTlIeVo5bmQtYmFqT2oyYWpXVTF4QmlLVmsyWjNLR203a2RyVTFyXzhpU01UbW52U0xOblN0Z2VYZW43MDhWaWRaNVdlc1d4SEo1UUFsMEstN1BjeEZIY24wR2pUQkczb3hnaFBzcy1fVWNhaHRnTUp3dUZzX2twXzVabEFPTW",
-      "source": "Windows Latest",
-      "beat": "Microsoft Designer",
-      "publishedDate": "2026-10-20T07:00:00.000Z",
-      "category": "ux"
-    },
-    {
       "id": "b06475ef0827785a",
       "title": "Webflow Campaigns Brings On-Brand Landing Pages, Ads and Analytics",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUHBRZ0JLTl9wdjFQMHRPU2ZhVktlUkd3MERpY3pWYi14Yzgya1Uya2ZBVG1tMEpEQmsyWDRua25SY2RBSkxEUG1EcmdBMDJ6UF9yVkttdW9OZzExTjJCZTRKd0FOdmxmcy1IbjZMcUVHck5LN1lZTHZWOWdFVVJycHE5QlVHV2ZUU3piWUR3T0RjZHRNRkEycXdn?oc=5",
@@ -2341,6 +2371,26 @@
       "category": "tools"
     },
     {
+      "id": "5f310e3d7cd4ce3d",
+      "title": "9 Canva AI Features for Social Media [Incl. Image Generator]",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ESEtuLWNaejk5b3dzYnk1N3pKUDB4eFYzekVpbEhEbjRVUWQ5MWxWMzA2cjdNSF9KUmRFWFNlZ20yYTZSalFfNUFRVkw5TzRWNWRPWkdTOTdmT25iczVGSFluajBEM3h5VUFTVUlFQ3o4aGhKMzU1ZQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9ESEtuLWNaejk5b3dzYnk1N3pKUDB4eFYzekVpbEhEbjRVUWQ5MWxWMzA2cjdNSF9KUmRFWFNlZ20yYTZSalFfNUFRVkw5TzRWNWRPWkdTOTdmT25iczVGSFluajBEM3h5VUFTVUlFQ3o4aGhKMzU1ZQ?oc=5\" target=\"_blank\">9 Canva AI Features for Social Media [Incl. I",
+      "source": "Metricool",
+      "beat": "Canva AI",
+      "publishedDate": "2026-10-13T07:00:00.000Z",
+      "category": "tools"
+    },
+    {
+      "id": "7433de90393caa3e",
+      "title": "AWN Jobs Roundup, October 13: 16 Animation and VFX Openings Worldwide",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZG9XczlfeDRBampqVWV5a2k1ZGI1SEhUTVZhTmNRd05iZExKWnd1ZjNvTVRsMElHQTdaTThkUDRBTmp5bGROR1Z6R0hPdXRQYXpYMUVrb0k0c2NoTDFsanZ0ZjMtSkxPdDlyR2RpemtOdjVtTGpMd1ZGNnVfckdNSG51aDVPMklJVEp2M0FOR2FQUG1BZmhv?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPZG9XczlfeDRBampqVWV5a2k1ZGI1SEhUTVZhTmNRd05iZExKWnd1ZjNvTVRsMElHQTdaTThkUDRBTmp5bGROR1Z6R0hPdXRQYXpYMUVrb0k0c2NoTDFsanZ0ZjMtSkxPdDlyR2RpemtOdjVtTGpMd1ZGNnVfckdNSG51aDVPMklJVEp2M0FOR2FQUG1BZmhv?oc=5\" target=\"_blank\">AWN",
+      "source": "Animation World Network",
+      "beat": "AI Motion Design",
+      "publishedDate": "2026-10-13T07:00:00.000Z",
+      "category": "ux"
+    },
+    {
       "id": "a69ad0eb279ae2e5",
       "title": "Microsoft unveils Maia 300, its most powerful AI chip yet - and it might make using Teams, Copilot and Cowork much better at last",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbkxTZjhjS05YdndrY09vU0wtLVRvbGYxTlBSRnZWR1hla2ZYc3lONlpVeFdTV21CQUdFclpva1J5R2pxUWZnMDF4dC1GMUdQSzcwNHRoV09sWHJ5cm5BenJEazhaN1Q0d0hibUpUZS0xRG1NUWRpVjZUTXBUMHBBZnVuSDBmRHd3SzB6LVpWVF9zUzJUVDR6aGFUUVZPTDFJWlB3bkMxRHE0SnFEaG5ZQjZMWG0tVmxZcTFwb19GS0Vqdzh2RXdOWDVHcFBuaGtNQUVjd1pjcGE0ZllWQlhNTjZhT21LVHR1b2JZ?oc=5",
@@ -2399,6 +2449,16 @@
       "beat": "AI Color Design",
       "publishedDate": "2026-10-10T07:00:00.000Z",
       "category": "tools"
+    },
+    {
+      "id": "3532e5c620b5f5e8",
+      "title": "The AI Vector Design Dilemma: Why Current Models Struggle to Break Through SVG Creation Bottlenecks",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wbTZDRnVIUzJkY2hLQUtXOFFrNF9tcUd4bjhGNml3NVUzalJUd2ticktOUWpqT3JmbHl1R0IyRWdSdHR3aDJoejM1ZDR4QkgwbnRMR1FtUQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wbTZDRnVIUzJkY2hLQUtXOFFrNF9tcUd4bjhGNml3NVUzalJUd2ticktOUWpqT3JmbHl1R0IyRWdSdHR3aDJoejM1ZDR4QkgwbnRMR1FtUQ?oc=5\" target=\"_blank\">The AI Vector Design Dilemma: Why Current Models Struggle to Break Through SVG Creation B",
+      "source": "Baidu AI Cloud",
+      "beat": "AI Icon Design",
+      "publishedDate": "2026-10-10T07:00:00.000Z",
+      "category": "ui"
     },
     {
       "id": "cbc58268d93825b1",
@@ -2629,6 +2689,16 @@
       "beat": "Webflow AI",
       "publishedDate": "2026-10-02T07:00:00.000Z",
       "category": "ai-tools"
+    },
+    {
+      "id": "aeb5b585652a1381",
+      "title": "RIP Microsoft Publisher: As a Pro Designer, Here Are the 8 Alternatives I Actually Recommend",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS3B5Z09ocTF5WlczOVRsdWpSWmFUaGRLTkNJSXJEajUyaU40QnoxT0pNV1p0UTZmSDZWeUV2YTZXSVRPWmp1ZXFPMmZJT2pDRll1RWFMOFpBa1JlWTNReEFuZmxzT0U5TVJkNEdyYnFmV3k0WFlZT3hRTkd2NUowYklOOWl0RldHcUpPYTljUUc1TWNEMVhyMk1XOXp2eXdmYkpzTmYtRTA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS3B5Z09ocTF5WlczOVRsdWpSWmFUaGRLTkNJSXJEajUyaU40QnoxT0pNV1p0UTZmSDZWeUV2YTZXSVRPWmp1ZXFPMmZJT2pDRll1RWFMOFpBa1JlWTNReEFuZmxzT0U5TVJkNEdyYnFmV3k0WFlZT3hRTkd2NUowYklOOWl0RldHcUpPYTljUUc1TWNEMVhyMk1XOXp2eXdmYkpzTmYtRTA?oc",
+      "source": "PCMag",
+      "beat": "Microsoft Designer",
+      "publishedDate": "2026-10-01T12:43:39.000Z",
+      "category": "ux"
     },
     {
       "id": "f4b6f7db4ad4ce1b",
@@ -2881,6 +2951,16 @@
       "category": "ai-tools"
     },
     {
+      "id": "6034aa931f69e05a",
+      "title": "What Is DALL-E? How It Worked and What Replaced It in 2026",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwSTVBSi1rVjRfMEFKbDVLXzJvd0Z5ZW1MVklYN3Q1dlhnNFpBNDV6ZjFxc2JJVS1kaWpVWi1kVDRDNTd3OEZ0QnJjQ3RmUWM?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwSTVBSi1rVjRfMEFKbDVLXzJvd0Z5ZW1MVklYN3Q1dlhnNFpBNDV6ZjFxc2JJVS1kaWpVWi1kVDRDNTd3OEZ0QnJjQ3RmUWM?oc=5\" target=\"_blank\">What Is DALL-E? How It Worked and What Replaced It in 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Shop",
+      "source": "Shopify",
+      "beat": "DALL-E Design",
+      "publishedDate": "2026-09-22T07:00:00.000Z",
+      "category": "ui"
+    },
+    {
       "id": "6fe97b6c86dc9861",
       "title": "Mirage Introduces Tesseract, a Video Creative Suite Built for AI Agents",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcXVnMDRLQWFlZElxdEFTUDBKakdVZHViSlF3OVd6Qm9DUm52YjNHSGZvcW1KYnZuWGtkS3p0ZDdRZzdhbmxmV0JQcXlkYVJkdkx3eDE0TWk0R29mX3dpY19Uc0lXeGZ0LXJDd0ZlSk5MODZ3alc3ZUphUWdjV1J4RDlyWElQc1Q0ZzFCNy1DeEd3QQ?oc=5",
@@ -2889,16 +2969,6 @@
       "beat": "AI Video Design",
       "publishedDate": "2026-09-22T07:00:00.000Z",
       "category": "ux"
-    },
-    {
-      "id": "766d8fee4e81b3e8",
-      "title": "ChatGPT Images: How To Use the ChatGPT Image Generator",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03UzlwVlRzQnBsaUJyRFRiSlpLVzRTaG1GRDA0VXlnUm41RlJ0bldxb3AtMVhLZUlaMGhRdVg1d0ZSMWNZRUNxZkVVNngyM0o5NlJINExhY3J4OVhYYWZEZjhpaGxTUQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE03UzlwVlRzQnBsaUJyRFRiSlpLVzRTaG1GRDA0VXlnUm41RlJ0bldxb3AtMVhLZUlaMGhRdVg1d0ZSMWNZRUNxZkVVNngyM0o5NlJINExhY3J4OVhYYWZEZjhpaGxTUQ?oc=5\" target=\"_blank\">ChatGPT Images: How To Use the ChatGPT Image Generator</a>&nbsp;&nbsp",
-      "source": "Shopify",
-      "beat": "AI Marketing Design",
-      "publishedDate": "2026-09-22T07:00:00.000Z",
-      "category": "ai-tools"
     },
     {
       "id": "86657ea6ea909e03",
@@ -3171,16 +3241,6 @@
       "category": "tools"
     },
     {
-      "id": "9344ee8dbcacae28",
-      "title": "LottieFiles and the business of a tiny moving heart",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5pMmxwSExEMFZ5MWE1eGtucE1ld3FiNVFmb3NrcFlnSmkzOG1TZWY4ZTkxdjFTWG9tZU5iclg1eTNWY1ZJcXc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE5pMmxwSExEMFZ5MWE1eGtucE1ld3FiNVFmb3NrcFlnSmkzOG1TZWY4ZTkxdjFTWG9tZU5iclg1eTNWY1ZJcXc?oc=5\" target=\"_blank\">LottieFiles and the business of a tiny moving heart</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">yespress.io</font>",
-      "source": "yespress.io",
-      "beat": "Lottie AI",
-      "publishedDate": "2026-09-12T07:00:00.000Z",
-      "category": "ui"
-    },
-    {
       "id": "14c5bfd9c766c882",
       "title": "A workflow-aligned framework for AI literacy in materials-informatics education: scientific judgment, equity, and curriculum design",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSWVuMF9yRVlKRWYzcDRHOE1JZmpQb3VUbVVzakJuV0EyZjVrZHhGTDNxcm1ISjBhck9HT21icG9QMVRmaTBZbkVpc1I5QmdNcTNIRURQcld3VVpDQTJTN3g3U1YwWGYyYzJGcTFUWnpRd1dtMVhqUEx1TmZDUWZtejZVdVVDOG02WjNfQTNNWTM?oc=5",
@@ -3241,11 +3301,11 @@
       "category": "ux"
     },
     {
-      "id": "d39ddf26f53a0d92",
-      "title": "I Tested 12 AI Marketing Tools — Here Are the Results",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU1BrVjNxQm95cUdpeUZNQVNHUjE3YWU5cVd6dEdCQlROZFp5UkozcDhsb3RnY1pkeGp4djR1MVk1NE5NbEVyejFFbUFQTWNwUUdqM080YnlWUTI4T09TRU12YTd5ZlJUMGFUSG13TWFsb09rQS1NOUZvaFNKeHlGMVp0blF4UQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPU1BrVjNxQm95cUdpeUZNQVNHUjE3YWU5cVd6dEdCQlROZFp5UkozcDhsb3RnY1pkeGp4djR1MVk1NE5NbEVyejFFbUFQTWNwUUdqM080YnlWUTI4T09TRU12YTd5ZlJUMGFUSG13TWFsb09rQS1NOUZvaFNKeHlGMVp0blF4UQ?oc=5\" target=\"_blank\">I Tested 12 AI Marketing ",
-      "source": "www.perfectcorp.com",
+      "id": "77fcefd3db13ebf7",
+      "title": "AI image models reshaping marketing campaigns",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZFh5b1pSdnBSbFNnNE1fQlRSeVA0X3Y0WktpRXByNFBaTmhxU2R2UUtzZGVWdV9tTWJTSVpTbFIzOXJBLVdaZ1ZXMDFqcEZrU240QlNCZTU5N1pQTmxvUFR0WU9vR2hhekR2RElNZkRrdXVmSkhVMnJlMTBSTDk3QmVCdUNYdTdJMzZ2SmZn?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOZFh5b1pSdnBSbFNnNE1fQlRSeVA0X3Y0WktpRXByNFBaTmhxU2R2UUtzZGVWdV9tTWJTSVpTbFIzOXJBLVdaZ1ZXMDFqcEZrU240QlNCZTU5N1pQTmxvUFR0WU9vR2hhekR2RElNZkRrdXVmSkhVMnJlMTBSTDk3QmVCdUNYdTdJMzZ2SmZn?oc=5\" target=\"_blank\">AI image models",
+      "source": "Marketing Tech News",
       "beat": "AI Marketing Design",
       "publishedDate": "2026-09-10T07:00:00.000Z",
       "category": "ux"
@@ -3379,6 +3439,16 @@
       "beat": "Sketch AI",
       "publishedDate": "2026-09-05T07:00:00.000Z",
       "category": "tools"
+    },
+    {
+      "id": "1e85f07a89e7161f",
+      "title": "Top 10 Webflow alternatives: Key features and pricing",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VRlZwMVNzQy01aEpTd0Rlc2NrMmNXQWt0N0QxTU5sN1NTZWZWZHpTVE8wWk9DbU5hYnBzZTZWUDU3N0lZMnJRVG9OakctaDl4MFRCUjhsWnBvSklLQ2p1YWotQzZvck83azloNw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9VRlZwMVNzQy01aEpTd0Rlc2NrMmNXQWt0N0QxTU5sN1NTZWZWZHpTVE8wWk9DbU5hYnBzZTZWUDU3N0lZMnJRVG9OakctaDl4MFRCUjhsWnBvSklLQ2p1YWotQzZvck83azloNw?oc=5\" target=\"_blank\">Top 10 Webflow alternatives: Key features and pricing</a>&nbs",
+      "source": "Hostinger",
+      "beat": "Webflow AI",
+      "publishedDate": "2026-09-04T07:00:00.000Z",
+      "category": "ai-tools"
     },
     {
       "id": "d56e4202c1aa120e",
@@ -3551,16 +3621,6 @@
       "category": "ux"
     },
     {
-      "id": "adb3680d8e522bc1",
-      "title": "Motion graphics tool Caddis puts a node graph in every layer",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYmV2OXFUb2UyaVpRWjZQOG0xNUs3MTg4UXdZT0xRb3BoaXNZd19NRUtDdUo4NEItZXdtcVJQcnJuSmt5YmpOMkxEY3k0Z3dyU2dLQlVOVFNFeldocVlFRFFQQkU2MEF6QkNuVWdsREhjR1lRQVhDOHRCRkFPZmVkOXVSN1BMRjlIUzhHVy1vMVI1OVU5WWI3dENicEUyM1px?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQYmV2OXFUb2UyaVpRWjZQOG0xNUs3MTg4UXdZT0xRb3BoaXNZd19NRUtDdUo4NEItZXdtcVJQcnJuSmt5YmpOMkxEY3k0Z3dyU2dLQlVOVFNFeldocVlFRFFQQkU2MEF6QkNuVWdsREhjR1lRQVhDOHRCRkFPZmVkOXVSN1BMRjlIUzhHVy1vMVI1OVU5WWI3dENicEUyM1px?oc=5\" target=",
-      "source": "CG Channel",
-      "beat": "AI Motion Design",
-      "publishedDate": "2026-08-31T07:00:00.000Z",
-      "category": "ux"
-    },
-    {
       "id": "d21b8f6f2a8bea6e",
       "title": "Graphic designers are trying to fix people's terrible AI flyers",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUklwekZxTXJqMkhldVo2YVJvSnNCcUU0OW12TWhjc0ZOMVA5dFR0MHNXcTlJSzVTbmFiR2puRC1YVzZOWGdodno4TkNtcWlqb3BSZXRUNXJFNnpGbUw5dGQ1ZzJ6UDIzVTNXd1FyeEwydUl6QkZVYWlUWlFwak5oVHFMN3JWQVNaNlp0Sk1rUjJyR1Y4QUJSaEtjY01HRjRzSGN6ODZlQ1dXNlp1VmxEc3Rzaw?oc=5",
@@ -3619,16 +3679,6 @@
       "beat": "AI Presentation",
       "publishedDate": "2026-08-28T07:00:00.000Z",
       "category": "ux"
-    },
-    {
-      "id": "e0215400dbc16c59",
-      "title": "A model-driven framework for automated UI prototyping with the two-hemisphere model",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZzZXY1NJNGI4aFlwQ2ZuSFB6Zm9zQ0xpRDktcXFTQzVVSnBDSVkyNzJLT1NaMmp0MEdxZjRUZTlUTUk2cHZqU2wwWjdWTWMyZTl0YWQxajdtR1BiODBxOFdnbk1qSXZUUEtIWEVSam9uSGtBZm5NSTU5RFN2cUdkb2VHUndXNzBzVDI2cGhmdjQ4TEt4ajQzM29R?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPZzZXY1NJNGI4aFlwQ2ZuSFB6Zm9zQ0xpRDktcXFTQzVVSnBDSVkyNzJLT1NaMmp0MEdxZjRUZTlUTUk2cHZqU2wwWjdWTWMyZTl0YWQxajdtR1BiODBxOFdnbk1qSXZUUEtIWEVSam9uSGtBZm5NSTU5RFN2cUdkb2VHUndXNzBzVDI2cGhmdjQ4TEt4ajQzM29R?oc=5\" target=\"_blank\"",
-      "source": "Frontiers",
-      "beat": "AI Design Systems",
-      "publishedDate": "2026-08-27T20:04:14.000Z",
-      "category": "tools"
     },
     {
       "id": "6d76956af66d6fb3",
@@ -3911,22 +3961,22 @@
       "category": "ux"
     },
     {
-      "id": "3593c3032a120667",
-      "title": "Runway Articles | AI prototyping: where it speeds up product work",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nQV9xWDhQN09qLUYtcGtMZlExOFkzdThIWG9sSk9ydndWZmtiM2JkbTJ1MHhELVhySWxJWWRxZDJBQmotZWtqbUR6RWM1ZFdxR08xVQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nQV9xWDhQN09qLUYtcGtMZlExOFkzdThIWG9sSk9ydndWZmtiM2JkbTJ1MHhELVhySWxJWWRxZDJBQmotZWtqbUR6RWM1ZFdxR08xVQ?oc=5\" target=\"_blank\">Runway Articles | AI prototyping: where it speeds up product work</a>&nbsp;&nbsp;<font color=",
-      "source": "Runway",
-      "beat": "Figma Make",
-      "publishedDate": "2026-08-14T07:00:00.000Z",
-      "category": "tools"
-    },
-    {
       "id": "733ba19215f6e180",
       "title": "The best AI tools for social media content creation in 2026",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yMHJISkdFRHptZ281T2tlWTU2ejZrcXFJdHZfa09xWnlqb1JZMDE2QWljeWZ3bVh0VmQydFJqSXdvbHBFRjZSbkVHUE1OejdLWXRBTXZ6WHR4cFFMZ2dXcmx4UDhBcm9ZYzE5U3Z3WEpPcEJR?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5yMHJISkdFRHptZ281T2tlWTU2ejZrcXFJdHZfa09xWnlqb1JZMDE2QWljeWZ3bVh0VmQydFJqSXdvbHBFRjZSbkVHUE1OejdLWXRBTXZ6WHR4cFFMZ2dXcmx4UDhBcm9ZYzE5U3Z3WEpPcEJR?oc=5\" target=\"_blank\">The best AI tools for social media content creation",
       "source": "Hootsuite Blog",
       "beat": "Adobe Stitch",
+      "publishedDate": "2026-08-15T14:19:04.000Z",
+      "category": "tools"
+    },
+    {
+      "id": "3593c3032a120667",
+      "title": "Runway Articles | AI prototyping: where it speeds up product work",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nQV9xWDhQN09qLUYtcGtMZlExOFkzdThIWG9sSk9ydndWZmtiM2JkbTJ1MHhELVhySWxJWWRxZDJBQmotZWtqbUR6RWM1ZFdxR08xVQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nQV9xWDhQN09qLUYtcGtMZlExOFkzdThIWG9sSk9ydndWZmtiM2JkbTJ1MHhELVhySWxJWWRxZDJBQmotZWtqbUR6RWM1ZFdxR08xVQ?oc=5\" target=\"_blank\">Runway Articles | AI prototyping: where it speeds up product work</a>&nbsp;&nbsp;<font color=",
+      "source": "Runway",
+      "beat": "Figma Make",
       "publishedDate": "2026-08-14T07:00:00.000Z",
       "category": "tools"
     },
@@ -3968,6 +4018,16 @@
       "source": "digital production",
       "beat": "AI Motion Design",
       "publishedDate": "2026-08-12T07:00:00.000Z",
+      "category": "ux"
+    },
+    {
+      "id": "de3cc43ea0b2da8a",
+      "title": "The Color of IKEA Sofas Over Time (1960–2021)",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWXU1SmRrSXVEUDRGQ2FkU3lGaVFWSFo0YlFVNVpjQUgya0IyVjI1ZXhlLVpSNVlGRDRfRGZxR0JlVVJsaE1aWWNJc2c1bThtSjA5YXFrSEFoV2szQUhrMjBEMk5OMlE4NjNKSzlJbzlVTlJEeTU4YUYwWkVkVEtyR2hR?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNWXU1SmRrSXVEUDRGQ2FkU3lGaVFWSFo0YlFVNVpjQUgya0IyVjI1ZXhlLVpSNVlGRDRfRGZxR0JlVVJsaE1aWWNJc2c1bThtSjA5YXFrSEFoV2szQUhrMjBEMk5OMlE4NjNKSzlJbzlVTlJEeTU4YUYwWkVkVEtyR2hR?oc=5\" target=\"_blank\">The Color of IKEA Sofas Over Ti",
+      "source": "Visual Capitalist",
+      "beat": "AI Data Viz",
+      "publishedDate": "2026-08-11T07:00:00.000Z",
       "category": "ux"
     },
     {
@@ -4081,16 +4141,6 @@
       "category": "ux"
     },
     {
-      "id": "9986677a96d6fe3f",
-      "title": "Priyanka Kuvalekar: The UX Researcher Behind Smarter Enterprise AI and Collaboration Tools",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRHlDbXAwOTRieGFqN3J4djNKeUtjTnJQSW1Dc0VqZElyTXVQNjJRRnl6ZXZUcTJnc0ZfS2YyVDRFdFhnaVY5QU9uelExazFkdXEwYzNMWm1MaVZvU1BuVUIxSllybG9CMGlWSXB3OGFZLThSWEhMMnNzVS1oNkQ4RmY1RVp1MzFQeUVZUloyOGZLdGl1UkZDMm5nZUprTkF0ZkR1QzFHcGdqT3RtdjR2TUN6SWlPbU80enUwcFAzeVc2cWJQM3d6c0FhemlkVjd3bmc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRHlDbXAwOTRieGFqN3J4djNKeUtjTnJQSW1Dc0VqZElyTXVQNjJRRnl6ZXZUcTJnc0ZfS2YyVDRFdFhnaVY5QU9uelExazFkdXEwYzNMWm1MaVZvU1BuVUIxSllybG9CMGlWSXB3OGFZLThSWEhMMnNzVS1oNkQ4RmY1RVp1MzFQeUVZUloyOGZLdGl1UkZDMm5nZUprTkF0ZkR1QzFHcGdqT3",
-      "source": "Tech Times",
-      "beat": "AI UX Design",
-      "publishedDate": "2026-08-05T07:00:00.000Z",
-      "category": "ux"
-    },
-    {
       "id": "e1c7a276631f5b7a",
       "title": "76 Open Research Questions in AI Usability",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Lb0FFZGJTd2RkcEJtMjhFcjJabndYS2QxVmdCZnlUSUJNRDByOHlVWTNOTUsxbkdXNnM1ZnNucUZ1VGdxR1REZVk1ekI2YVJpZEVpOFltdFdnekxRcm5mWDRxQQ?oc=5",
@@ -4119,6 +4169,26 @@
       "beat": "Spline 3D AI",
       "publishedDate": "2026-08-04T07:00:00.000Z",
       "category": "web"
+    },
+    {
+      "id": "481967fd9bfba634",
+      "title": "How To Use AI for Your Ecommerce Business (2026)",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pTjltbk5zd1FIUmtuWndfRzVSXzlCQUQ5NGhRNFBpMzVsM1R3bWxuWC00NEFkMWhpVkFmSVlTZlg3c2NFcHdCd192a0tINkg1VHJGWA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pTjltbk5zd1FIUmtuWndfRzVSXzlCQUQ5NGhRNFBpMzVsM1R3bWxuWC00NEFkMWhpVkFmSVlTZlg3c2NFcHdCd192a0tINkg1VHJGWA?oc=5\" target=\"_blank\">How To Use AI for Your Ecommerce Business (2026)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Shopify",
+      "source": "Shopify",
+      "beat": "Design + AI Tools",
+      "publishedDate": "2026-08-04T07:00:00.000Z",
+      "category": "ui"
+    },
+    {
+      "id": "4df43ee79db8afd6",
+      "title": "The best laptops for 3D modelling you can buy, as tested by our experts",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZjJNU2xnWHk1TGZXU3RFR0JMTlEzNUItN1pMb1BUeXgyUGNhSl9QdGlodUxQQ0FMekNLNEw0LWFZN1FJQlp3dUFGVTVBSWRIMVNVN3NTSHo4dmpuTWFNS2RYMFhLZENOR21mSUhleldYdkdwZXlKcXdDcC0?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZjJNU2xnWHk1TGZXU3RFR0JMTlEzNUItN1pMb1BUeXgyUGNhSl9QdGlodUxQQ0FMekNLNEw0LWFZN1FJQlp3dUFGVTVBSWRIMVNVN3NTSHo4dmpuTWFNS2RYMFhLZENOR21mSUhleldYdkdwZXlKcXdDcC0?oc=5\" target=\"_blank\">The best laptops for 3D modelling you ca",
+      "source": "Creative Bloq",
+      "beat": "Creative AI",
+      "publishedDate": "2026-08-04T07:00:00.000Z",
+      "category": "ux"
     },
     {
       "id": "191b1721eee9e56d",
@@ -4318,16 +4388,6 @@
       "source": "HP",
       "beat": "AI Video Design",
       "publishedDate": "2026-07-24T22:22:09.000Z",
-      "category": "ux"
-    },
-    {
-      "id": "5faba6e7df276320",
-      "title": "AI-Enhanced Mobile Creativity: The OmniBook Ultra Flip for Designers on the Go",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUnBNRzQ5Q2o2WUtGV081alBodkFIWVZ5cTJiUUU1dkgtYU9VWThlS2tIbzlucnlZbjhGM0V1N3pXV3RXSzlISW04NkJqZm9JN0I1Z3NFSjJzbUV3Qk1HbmVOeTJRZnBUbDV1OUM2dFpIdTl5SUJiclpjcUxyT0Z3RS1pS3o3NERlejZsZG5ydU5nNXBwV0FYX2U1QQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPUnBNRzQ5Q2o2WUtGV081alBodkFIWVZ5cTJiUUU1dkgtYU9VWThlS2tIbzlucnlZbjhGM0V1N3pXV3RXSzlISW04NkJqZm9JN0I1Z3NFSjJzbUV3Qk1HbmVOeTJRZnBUbDV1OUM2dFpIdTl5SUJiclpjcUxyT0Z3RS1pS3o3NERlejZsZG5ydU5nNXBwV0FYX2U1QQ?oc=5\" target=\"_blan",
-      "source": "HP",
-      "beat": "AI Illustration",
-      "publishedDate": "2026-07-24T07:55:33.000Z",
       "category": "ux"
     },
     {
@@ -5251,26 +5311,6 @@
       "category": "tools"
     },
     {
-      "id": "228dae3523b28fb5",
-      "title": "Top AI Logo Makers in 2026 [Ad]",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTW9vSXJkM19FMWJ6cEJxdnZxTGNtNlcyb2w1MlFmYTdmTEl0bXJibFg0eGdNTC10RXlUVXFONElNbjRrZjdVaUtmTHBQZmxhakZKcDJ5NURiM3FUM0w0NE9rRmNZOE0zTmVGUzBVZmtseXFQcWl4dzJJUW5kbFZsdzJnbXozMVZmZmc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQTW9vSXJkM19FMWJ6cEJxdnZxTGNtNlcyb2w1MlFmYTdmTEl0bXJibFg0eGdNTC10RXlUVXFONElNbjRrZjdVaUtmTHBQZmxhakZKcDJ5NURiM3FUM0w0NE9rRmNZOE0zTmVGUzBVZmtseXFQcWl4dzJJUW5kbFZsdzJnbXozMVZmZmc?oc=5\" target=\"_blank\">Top AI Logo Makers i",
-      "source": "Digital Information World",
-      "beat": "AI Color Design",
-      "publishedDate": "2026-06-24T07:00:00.000Z",
-      "category": "ux"
-    },
-    {
-      "id": "9958c635bcb143b1",
-      "title": "Full Review of My Top 7 Go-To Online Image Editors for Content Creators",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUi1qUGNTbzY3alFjVnFjcTdXWUlfOWRxVlFqczU2d0lFNExSUDh3ZEZyWnZHLU16bnJEZW9TdzYxRDJwS0dBeWhQVlp2SWNkMlZGM2IweUpXdUh1S0ZfOTgxSVRKamxqaGwyb19HUy1kcGt1aWpST1RaVjczNEdQNE9NYW93Sk9xUEpVV0NNQkZpRDdnT0FwZVU0MTdqTWJValZXeA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQUi1qUGNTbzY3alFjVnFjcTdXWUlfOWRxVlFqczU2d0lFNExSUDh3ZEZyWnZHLU16bnJEZW9TdzYxRDJwS0dBeWhQVlp2SWNkMlZGM2IweUpXdUh1S0ZfOTgxSVRKamxqaGwyb19HUy1kcGt1aWpST1RaVjczNEdQNE9NYW93Sk9xUEpVV0NNQkZpRDdnT0FwZVU0MTdqTWJValZXeA?oc=5\" t",
-      "source": "PC Tech Magazine",
-      "beat": "AI Icon Design",
-      "publishedDate": "2026-06-24T07:00:00.000Z",
-      "category": "ux"
-    },
-    {
       "id": "478675606bb3778f",
       "title": "25 Best AI Code Generators",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ycG05d1o5cGJHdDlYWVZZbEp5cF9Ed3VMdjdENFdQQjBlejJHZHlWSnJQS3dJb1BfQWo5enJTRENPbzdjdWNvTEgyMVdkRjZ0eFhxSDBpcEh2SjZTSE9FeWZkRV9jSVhDd05r?oc=5",
@@ -5679,16 +5719,6 @@
       "beat": "Adobe Stitch",
       "publishedDate": "2026-06-18T07:00:00.000Z",
       "category": "tools"
-    },
-    {
-      "id": "fb09fd7458cbd7e9",
-      "title": "Midjourney Reveals Full-Body Medical Scanner, Expanding Beyond AI Image Generation",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT3JZSFZxVEc1SXU0VGZISW9xNmdCcngwWHRtaXAwUXg2Vzd4QUJlYXM3NlZ6X0I1TXhLZlVkUnpKbVBORXBXbnJ4cWNpbVN1VHR6WkNmNmpWeFMtRXN3MHpfRkd0UDZmcjBZanNWXzlXcUh3aUx4VmlYQ1YwRl9tbGpmeEM1QW0zZDliWExkX0JxZTFSc2VwZEhKYmVfbjdVTlJTX3p2cWlkdw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT3JZSFZxVEc1SXU0VGZISW9xNmdCcngwWHRtaXAwUXg2Vzd4QUJlYXM3NlZ6X0I1TXhLZlVkUnpKbVBORXBXbnJ4cWNpbVN1VHR6WkNmNmpWeFMtRXN3MHpfRkd0UDZmcjBZanNWXzlXcUh3aUx4VmlYQ1YwRl9tbGpmeEM1QW0zZDliWExkX0JxZTFSc2VwZEhKYmVfbjdVTlJTX3p2cWlkdw",
-      "source": "Tekedia",
-      "beat": "Midjourney Design",
-      "publishedDate": "2026-06-18T07:00:00.000Z",
-      "category": "ux"
     },
     {
       "id": "e4c303706c9e71c2",
@@ -6311,16 +6341,6 @@
       "category": "ux"
     },
     {
-      "id": "4b20172407237236",
-      "title": "The Evolution of AI Video Generators in Creative Production",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbnhVbjNIUWR0MDNNN0t6VG9EV1J3aXdWOVFOVktjY2tiUXFickJ3QlBRajZ6ZE56ZHJ6d3lsT0xqR3BsV0x2QU5lamppVzdPUWtIQ3lsaWduR3YtSDBUWl9vT0xmRmdkWjBsQ1l2LS1MU3ZpWVd2bFZFbDd5S3ZxaFZybXdEaXJxbDJtMmRFMS1meUdlQlNfMUQ3eVNnOFl6UW5sQ3dGOHVyd3ZhVDlkQkxOaWR4Z2J0V1E2ejJKUWc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbnhVbjNIUWR0MDNNN0t6VG9EV1J3aXdWOVFOVktjY2tiUXFickJ3QlBRajZ6ZE56ZHJ6d3lsT0xqR3BsV0x2QU5lamppVzdPUWtIQ3lsaWduR3YtSDBUWl9vT0xmRmdkWjBsQ1l2LS1MU3ZpWVd2bFZFbDd5S3ZxaFZybXdEaXJxbDJtMmRFMS1meUdlQlNfMUQ3eVNnOFl6UW5sQ3dGOHVyd3",
-      "source": "Siliconindia",
-      "beat": "AI Video Design",
-      "publishedDate": "2026-06-01T07:00:00.000Z",
-      "category": "ux"
-    },
-    {
       "id": "da0d1b4fe16ac090",
       "title": "Stop your AI From Building The Same Website Twice",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GeHVjN29qTk9jNE1HcjAwOFNUNURDTDEyZVNwSThFYlZjUG9xTk5sdkJ4ZGg5TmV6TmxtRWZRaHlEVG1taTlGR2g3aHNVc09rSmxsV09GRnI2bjZueVBWcmxkbVRqdHlFMEJHNHpWSFpzSVEySmc?oc=5",
@@ -6457,6 +6477,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRE00UlRfQVc0NUdjaE9zRmJtV1E1SFNsWjBFSEFoWDl5amo4cGVMbWpJTGZKUEZDOGNLQ1JBeVhKLW0xeElWUldxUm90Zi1LVFp6Y1IzNVpDNUMtMGhCZWY0NzJuX045TG93WWZad2NmcEdwOFVtMEZxaDRUU1VBSjRqMGdFYXQ0a0FMSTA3ek0xc0NPamdDWWZsaEtzMV9FWkVpTHQwc1hfLU",
       "source": "Business Wire",
       "beat": "AI Marketing Design",
+      "publishedDate": "2026-05-27T07:00:00.000Z",
+      "category": "ux"
+    },
+    {
+      "id": "0a3dfe7d782feb09",
+      "title": "Create a QR code generator for links and campaigns",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqT0hPWDhuTmpROUNhVG5vM1owcXI0RFcwMDFoVjBYRDB2V3k5YkUxQkh5NFU1RkxZb1BTcXBsdUhvQ05XRmJGNVlEVGRkNC0yaEhyX1lzNDM3dHpZejRvdVVobEhXaGwwcnRDTm1Uc2lxUzZvWXc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBqT0hPWDhuTmpROUNhVG5vM1owcXI0RFcwMDFoVjBYRDB2V3k5YkUxQkh5NFU1RkxZb1BTcXBsdUhvQ05XRmJGNVlEVGRkNC0yaEhyX1lzNDM3dHpZejRvdVVobEhXaGwwcnRDTm1Uc2lxUzZvWXc?oc=5\" target=\"_blank\">Create a QR code generator for links and campaig",
+      "source": "Hostinger",
+      "beat": "AI Web Design",
       "publishedDate": "2026-05-27T07:00:00.000Z",
       "category": "ux"
     },
@@ -7121,6 +7151,16 @@
       "category": "tools"
     },
     {
+      "id": "d688eb243756bee9",
+      "title": "I asked ChatGPT Images 2.0 to redesign my app UIs – and wow",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcF9BRi1jdjZzZjZjM1B3YnA4d3NJR1pEdEQ4aGVMMG5NRFZFMnBXOVBaOHNsR1NSUDJkRkY2UktqUFoweENpYmRJS2JlVHF3eDdMemE4OENwaEVCcXFYZkg2SWhQdHQ4NUpJV3EzZjZPNDNWZktwUUFhTnRycklGT01JYm4?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNcF9BRi1jdjZzZjZjM1B3YnA4d3NJR1pEdEQ4aGVMMG5NRFZFMnBXOVBaOHNsR1NSUDJkRkY2UktqUFoweENpYmRJS2JlVHF3eDdMemE4OENwaEVCcXFYZkg2SWhQdHQ4NUpJV3EzZjZPNDNWZktwUUFhTnRycklGT01JYm4?oc=5\" target=\"_blank\">I asked ChatGPT Images 2.0 t",
+      "source": "ZDNET",
+      "beat": "AI Design Feedback",
+      "publishedDate": "2026-04-30T07:00:00.000Z",
+      "category": "ux"
+    },
+    {
       "id": "7b8930a17cd37832",
       "title": "All3 raises $25m to automate construction with legged robots and AI design software",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rZTJvVi01ZmRIcW5QNjd3a3ZJWUROV0s0YVFLVmtXX3djdjlHUEQ4c201NEVFOVdiUXRWTFA5WHJkbE0xeEVibzdLYlFhd1VXOUZ3MXkwaFcyd0NNNmw1THo5T0RzWE9QYVhDZkNSd0ZTbm9aenl4UGhrSG0?oc=5",
@@ -7581,16 +7621,6 @@
       "category": "ux"
     },
     {
-      "id": "6d546cf588be509b",
-      "title": "Claude Design AI tool delivers powerful new boost for visual creators",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLTA3ZUwxWmdDaGhjVmhUc0V2VWpRVGZTLWN1Rk5heWRXd2cyeWJMZ0d2UUZ1WERRNlFTVjRSWmtVUElOQllYbUx0YjRzS3RVenM1YlduR1VnRElhd0tsVTlCTE40N01OMXdfbFdvdTZmNUVGUnZNOVY2dmFXSWc1d19R?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPLTA3ZUwxWmdDaGhjVmhUc0V2VWpRVGZTLWN1Rk5heWRXd2cyeWJMZ0d2UUZ1WERRNlFTVjRSWmtVUElOQllYbUx0YjRzS3RVenM1YlduR1VnRElhd0tsVTlCTE40N01OMXdfbFdvdTZmNUVGUnZNOVY2dmFXSWc1d19R?oc=5\" target=\"_blank\">Claude Design AI tool delivers ",
-      "source": "Pune Mirror",
-      "beat": "AI Prototyping",
-      "publishedDate": "2026-04-21T07:00:00.000Z",
-      "category": "ux"
-    },
-    {
       "id": "795dc15e2ae06f32",
       "title": "Why Anthropic’s New Claude Design is Already Disrupting the UI/UX Industry",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BMDgzSlc2dVBTMTlOcmRVb3hfbzJxcnF5RGVCYllLYmJzWDN2R1lVVWpBbmhLWFRxVl9tMUFKaW1OUlpIQk84UU12ckx2cTRFZTg4UjJreWxoRG9MTndORzBZbDI5NlBYbnpIMWN5MDZJUQ?oc=5",
@@ -7666,6 +7696,16 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeDc5aGZKZkNMbVliUUczQlgyelJCcDJXZnhVQ0NFalA2enBXUEFTQlZsS0ZWMEJRcVlCM2ZnT0ZieVpmOTVyUFJ6ZU9kajVPc2VxbjdPRXA2dTk2M2VGV0htZVFGLVhLdV9BbVBkeEVnWEVBa0RjQjk4X3VGWmRESUV4eDZZRGhyam1SQkF6TWtSM2R4SHFwLVN0aTN4WHAyYlFDRGRwLVRrN19X?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOeDc5aGZKZkNMbVliUUczQlgyelJCcDJXZnhVQ0NFalA2enBXUEFTQlZsS0ZWMEJRcVlCM2ZnT0ZieVpmOTVyUFJ6ZU9kajVPc2VxbjdPRXA2dTk2M2VGV0htZVFGLVhLdV9BbVBkeEVnWEVBa0RjQjk4X3VGWmRESUV4eDZZRGhyam1SQkF6TWtSM2R4SHFwLVN0aTN4WHAyYlFDRGRwLVRrN1",
       "source": "CMSWire",
+      "beat": "AI Prototyping",
+      "publishedDate": "2026-04-20T07:00:00.000Z",
+      "category": "ux"
+    },
+    {
+      "id": "2d12c147137487bc",
+      "title": "Anthropic: Claude Design Launches As AI-Powered Visual Creation And Prototyping Platform",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY2Y2cUtVMHFKa0pORDBpdmpoLWZ4NmlwTW50YWNtekxPOGxoV2FoemdDTm52UU1zTkloUmttcGRJbG9RZG8yN0dFLXFtOWhxZWZmTnhPVm9jYTJYd29nQzRVZ2MtNWxqSEIwcDFZOGVNYkZ3V3Y3SWw2XzA4ZnNGU3RmV3hlSGNfb3FkakhEUFU3bDlwQ2JOY0EwNmtQbUZpcElSM3JVLTZaWDDSAbABQVVfeXFMT3RWNzY4TUdHT2pUc0NEdW95ZmJkYjl1Z1FMVWhTb0FxUHRUM1pNTWdQbF9XSC1sUFNRNEVoQlpGU2ZlOFRkcnBFcXQwaWNRWDVMRXNVMEItaEV4YTJTU0ZMRlVscmlLVjRTYThNRGxfT3gwMTVSb1NvN3NDOU1ZMlVVMlFkOXNlUkJPaTYzMkJ1XzRhVjctYXJhUUJGVVUtdnRVdmlCOE1RTmNjdEl3ZGo?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY2Y2cUtVMHFKa0pORDBpdmpoLWZ4NmlwTW50YWNtekxPOGxoV2FoemdDTm52UU1zTkloUmttcGRJbG9RZG8yN0dFLXFtOWhxZWZmTnhPVm9jYTJYd29nQzRVZ2MtNWxqSEIwcDFZOGVNYkZ3V3Y3SWw2XzA4ZnNGU3RmV3hlSGNfb3FkakhEUFU3bDlwQ2JOY0EwNmtQbUZpcElSM3JVLTZaWD",
+      "source": "Pulse 2.0",
       "beat": "AI Prototyping",
       "publishedDate": "2026-04-20T07:00:00.000Z",
       "category": "ux"
@@ -8041,6 +8081,16 @@
       "category": "tools"
     },
     {
+      "id": "72007ba31070c2b0",
+      "title": "Adobe and Canva releases push AI deeper into creative workflows",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSjFLYTl4V1VfTWxMdGxONm5HeC12Nm9yUjZmRW9KeG5QTFcwbnRscm53eEJTaG1nZmFNZWIyZW1aRXczRE5nYnBGZEh6SlZQOGF3UjBxQmhnby03bVF6NWI5ZVp1cUh3T1Q3ZFJyYmxBN2JDQTFYcDlWT0V0Zl9TQnRZcXhPaGprRVNCeg?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPSjFLYTl4V1VfTWxMdGxONm5HeC12Nm9yUjZmRW9KeG5QTFcwbnRscm53eEJTaG1nZmFNZWIyZW1aRXczRE5nYnBGZEh6SlZQOGF3UjBxQmhnby03bVF6NWI5ZVp1cUh3T1Q3ZFJyYmxBN2JDQTFYcDlWT0V0Zl9TQnRZcXhPaGprRVNCeg?oc=5\" target=\"_blank\">Adobe and Canva r",
+      "source": "MarTech",
+      "beat": "AI Marketing Design",
+      "publishedDate": "2026-04-16T07:00:00.000Z",
+      "category": "tools"
+    },
+    {
       "id": "df84376a47b07717",
       "title": "What is creative AI?",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SUFJGbmlpYUR4akczMkRGLTlLRUg5bGhaZlJJNFhNX1JoSUFmS1QwblZ0OEMwNkZKaUNFeG51MTc5UkJ2YmU0VEJHOUFzVUFqcUNHcVNhSm54dmJsVjdvRTVjbFBsUjRHeUhVZi10ZTNvdXN1?oc=5",
@@ -8161,6 +8211,16 @@
       "category": "tools"
     },
     {
+      "id": "7f80c3edd2b15070",
+      "title": "Anthropic prepares Opus 4.7 and AI design tool, VCs offer up to 800 billion dollars",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN3BIMi1fQ2tJdFZRcmhFcUl1TTcyeWNGY0xoQ1dOcmhYckZ3NFZuSU1JTEhEdWYzbkFTY0xqdWJoYTg1Q05ZOThZRTRQemZNdWNFNjRac2RUS2o5d2pBcVduX0lLMlF5TFFDazNCN2d1RG9NUElCc0hfZ0NnZEswRzdIOWZ3SUZDdFlQYVgyN25hd21lSkw3X2l5bVhOcGpZbWtwS3U5NXRBUVU?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN3BIMi1fQ2tJdFZRcmhFcUl1TTcyeWNGY0xoQ1dOcmhYckZ3NFZuSU1JTEhEdWYzbkFTY0xqdWJoYTg1Q05ZOThZRTRQemZNdWNFNjRac2RUS2o5d2pBcVduX0lLMlF5TFFDazNCN2d1RG9NUElCc0hfZ0NnZEswRzdIOWZ3SUZDdFlQYVgyN25hd21lSkw3X2l5bVhOcGpZbWtwS3U5NXRBUV",
+      "source": "the-decoder.com",
+      "beat": "Adobe Stitch",
+      "publishedDate": "2026-04-15T07:00:00.000Z",
+      "category": "tools"
+    },
+    {
       "id": "9d0a38f8dd4fe320",
       "title": "Claude Opus 4.7 Coming This Week: The Information Leak and New AI Design Tool",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUE5XMnBIWmRiZmszRGFFc1hKc24yemRtbzI3ZHYwaGZJNHRuS2FzZWJpSlM4dVhaR0N0aUF5SldfcnZPelVoT05VRzBPbWRuWlJnN0pIbTI4c1VzQk9DVmFwajB6TXNpbGlvUEhfTEJqQlVzUkRqZVFyNVk5M1JHSW9JNE1iRnJjdl80bzFQbFo?oc=5",
@@ -8176,6 +8236,16 @@
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNN2llR1AxTGVoczZzUnJLMDBkcnlTZnMyNzNfS0JrdTMwNlRLaUE5d2t2ME9vazhsc0NLcGVHdk5TVVoxNHlGRGRHSWQtdkQ5bFRscHNvbHhWT2tIRDM2S3BxcWpySkNGYm5pbmEwMlNIZVpROXFQVzN4RkVNNGJuaFBjN3ZYdHIzcU1fU0lCMDlwSExqVmtxTVRQSENuenAzbDBLN2pJN3JibmJCc0V2LWQ3VmJ1Q190c0JxQmp2MlJDOExFWnVrNmk0Tl9IVHFFbW45YV9tQTEzRTFFMmJnSGtiajlIWFXSAewBQVVfeXFMTmRSSE9hZ24zMGxUek1IMElVT3hwTnl6UVJlbmcwWmVVbkkzNlFCdU9iV2VYdy04N2RxZEFlUVhycFQtNFBNQ1RTRS10ZWxHYUpfT1pTYXdkd2NzZlg0alQxSFVkYVY1UWt1NzkzRVJfNjJBdmRucUJVbEd3N3JsRFBWSWdZQWozRkN2anNST1hyb0xPeWRpNDBPQXZWNmdtWUZJN1o1VEVjQWlQdDBwWXo4eThCdFoyWVpUQW9EWTVVNlRQUjdkVjZiZVNkenNITzRodENZcTJ0QlFkem8zQVAzakJnQWdqcldrdUI?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxNN2llR1AxTGVoczZzUnJLMDBkcnlTZnMyNzNfS0JrdTMwNlRLaUE5d2t2ME9vazhsc0NLcGVHdk5TVVoxNHlGRGRHSWQtdkQ5bFRscHNvbHhWT2tIRDM2S3BxcWpySkNGYm5pbmEwMlNIZVpROXFQVzN4RkVNNGJuaFBjN3ZYdHIzcU1fU0lCMDlwSExqVmtxTVRQSENuenAzbDBLN2pJN3Jibm",
       "source": "India Today",
+      "beat": "Adobe Stitch",
+      "publishedDate": "2026-04-15T07:00:00.000Z",
+      "category": "tools"
+    },
+    {
+      "id": "f779b4f5cec4519e",
+      "title": "Claude Opus 4.7 Nears Launch But Anthropic's Strongest AI Remains Off Limits",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUZE8yX2VUX0tvbVJQNHliV1ZfeWxZTkNkTjUyR2stVm1yUm1HREVEYnMwUHlGdkpHWkk2STVzMHhXNm1PbmFsUFhSV3NEVlRFYzVLN1FDaWUxN25Jb1g2c0dvRjRxdw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUZE8yX2VUX0tvbVJQNHliV1ZfeWxZTkNkTjUyR2stVm1yUm1HREVEYnMwUHlGdkpHWkk2STVzMHhXNm1PbmFsUFhSV3NEVlRFYzVLN1FDaWUxN25Jb1g2c0dvRjRxdw?oc=5\" target=\"_blank\">Claude Opus 4.7 Nears Launch But Anthropic's Strongest AI Remains Off",
+      "source": "Yellow.com",
       "beat": "Adobe Stitch",
       "publishedDate": "2026-04-15T07:00:00.000Z",
       "category": "tools"
@@ -8239,16 +8309,6 @@
       "beat": "Lottie AI",
       "publishedDate": "2026-04-14T11:20:16.000Z",
       "category": "motion"
-    },
-    {
-      "id": "57817b8b85ae4198",
-      "title": "Figma and Wix shares tumble as Anthropic targets AI web design market",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQenozMlNCMUJaN0VDX3ktWTZ4MFpaak5VREJJWFZlLTR4R2ZoaUJILWdaWDdFUkxrOGp6OFVDeXhrbG53YVlKdmZNcFpQY09tSTg3VDM3dXpJZHJhVWUySWx0X183MVIzQ3IzQnN2X3JEMlRtQVJLaTNQMWV0UzZQUFV2eUtYRUlxaWF5NmZ1RnRYdGs2SENyQXRWNGRXQTA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQenozMlNCMUJaN0VDX3ktWTZ4MFpaak5VREJJWFZlLTR4R2ZoaUJILWdaWDdFUkxrOGp6OFVDeXhrbG53YVlKdmZNcFpQY09tSTg3VDM3dXpJZHJhVWUySWx0X183MVIzQ3IzQnN2X3JEMlRtQVJLaTNQMWV0UzZQUFV2eUtYRUlxaWF5NmZ1RnRYdGs2SENyQXRWNGRXQTA?oc=5\" target=\"",
-      "source": "Yahoo Finance",
-      "beat": "Adobe Stitch",
-      "publishedDate": "2026-04-14T07:00:00.000Z",
-      "category": "tools"
     },
     {
       "id": "ddcd3f0d89396379",
@@ -9201,26 +9261,6 @@
       "category": "ui"
     },
     {
-      "id": "39a8ad6146af5f23",
-      "title": "A behaviour-adaptive AI assistant enhancing accessibility and usability for blind users through real-time interaction personalization",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xX0VBSzZwbENNOEJodmVfZ080Q2tRenlPWk44ZzJURTh5VW9pR25HbU8wQUZ5MERpS3ZReUduMi0xemJISlI5cG5lRzF4OUItX1JHSDNCeExqRV9xaDFz?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xX0VBSzZwbENNOEJodmVfZ080Q2tRenlPWk44ZzJURTh5VW9pR25HbU8wQUZ5MERpS3ZReUduMi0xemJISlI5cG5lRzF4OUItX1JHSDNCeExqRV9xaDFz?oc=5\" target=\"_blank\">A behaviour-adaptive AI assistant enhancing accessibility and usability for bli",
-      "source": "Nature",
-      "beat": "AI User Testing",
-      "publishedDate": "2026-03-09T07:00:00.000Z",
-      "category": "ux"
-    },
-    {
-      "id": "a6428701fd171194",
-      "title": "Prototyping Tools: A Comprehensive Guide Intro",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55Sk1Lbk1nLVpONmNyZlFqbXc2V0xXVGVPYW1LRHd2Y2hkazBGTHZObWN3N3ZhelZJS2syX0tMNzBqRDU4WmVvdnVEWHlKUUMyUDliSG5RMExlNnlHZkJzWA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE55Sk1Lbk1nLVpONmNyZlFqbXc2V0xXVGVPYW1LRHd2Y2hkazBGTHZObWN3N3ZhelZJS2syX0tMNzBqRDU4WmVvdnVEWHlKUUMyUDliSG5RMExlNnlHZkJzWA?oc=5\" target=\"_blank\">Prototyping Tools: A Comprehensive Guide Intro</a>&nbsp;&nbsp;<font color=\"#6",
-      "source": "Coursera",
-      "beat": "AI Prototyping",
-      "publishedDate": "2026-03-09T07:00:00.000Z",
-      "category": "ui"
-    },
-    {
       "id": "8a859d99bfdfd539",
       "title": "5 AI Tools That Can Earn You Money in 2026 | Futurism",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jYUQyclZ4Xy1GMTgyd3JFZ0pnd2llVGdQejI0ak9Nelc2YWl5dnJ6M0pBdTByUEFfRFRUN3pKSXRLaEdoSWVnekxTSUlyRDZoWkwxRXB5V21vcmZXenlWVnRUMVdVTGdYS2JNclNxdXgwODcteGhZaHBmZw?oc=5",
@@ -9361,14 +9401,14 @@
       "category": "ux"
     },
     {
-      "id": "cfdafedea77d196d",
-      "title": "Pencil.dev Connects Visual Design With Responsive Code",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jbVc4RWRPTmFncHgzR1RvOVpNVE96SXZ1dzEwTEhUQ2NJT2UydndhUWZXNXRFdGg1OGNQeHpLSVFIUGg5RDBCZ0RybUUxR1RrUzFSWFoxckR0T2VxTUdFcGFZc2pKSzI4cHhHcA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5jbVc4RWRPTmFncHgzR1RvOVpNVE96SXZ1dzEwTEhUQ2NJT2UydndhUWZXNXRFdGg1OGNQeHpLSVFIUGg5RDBCZ0RybUUxR1RrUzFSWFoxckR0T2VxTUdFcGFZc2pKSzI4cHhHcA?oc=5\" target=\"_blank\">Pencil.dev Connects Visual Design With Responsive Code</a>&nb",
+      "id": "d0d82ccf3b46596e",
+      "title": "Claude Code Figma MCP Brings UI Designs Back for Team Review",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYbXF3ZGZCdW0zRDNEUWZvVjIyeFBhclE1REhSUWdnQjU0U3ItSnNaVDU3bnE3MW95UVFrOHA2YkhabXFESXlUSk9jSTU2bEk3SHVDVHNRZ1pGQzFhOFBPSWh3?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYbXF3ZGZCdW0zRDNEUWZvVjIyeFBhclE1REhSUWdnQjU0U3ItSnNaVDU3bnE3MW95UVFrOHA2YkhabXFESXlUSk9jSTU2bEk3SHVDVHNRZ1pGQzFhOFBPSWh3?oc=5\" target=\"_blank\">Claude Code Figma MCP Brings UI Designs Back for Team Review</a>&nbsp;&nbsp",
       "source": "Geeky Gadgets",
-      "beat": "AI CSS Generation",
+      "beat": "AI Design Systems",
       "publishedDate": "2026-03-03T08:00:00.000Z",
-      "category": "ux"
+      "category": "tools"
     },
     {
       "id": "082751b5cfc46228",
@@ -9516,7 +9556,7 @@
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BRC1ZeWZiaDh1UDA4M0t2NlB3TEpObjVNMVk5Q2dBVHZyR3lLdWlFcWpBTWZIWUxEQnpJWVhuTUlPUnNIZEllWGZ2VVhudXgwTlBNanhqVUU2cFN6QkRyM2NCTzdULTBsV0NNd0hB?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5BRC1ZeWZiaDh1UDA4M0t2NlB3TEpObjVNMVk5Q2dBVHZyR3lLdWlFcWpBTWZIWUxEQnpJWVhuTUlPUnNIZEllWGZ2VVhudXgwTlBNanhqVUU2cFN6QkRyM2NCTzdULTBsV0NNd0hB?oc=5\" target=\"_blank\">I've created thousands of AI images and these are the best ",
       "source": "Tom's Guide",
-      "beat": "Ideogram AI",
+      "beat": "Midjourney Design",
       "publishedDate": "2026-02-24T08:00:00.000Z",
       "category": "ux"
     },
@@ -9669,16 +9709,6 @@
       "beat": "Wix AI",
       "publishedDate": "2026-02-20T08:00:00.000Z",
       "category": "ux"
-    },
-    {
-      "id": "b115f04349b92469",
-      "title": "What’s the Best Logo Design Software for PC? [Free &amp; Paid]",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VLWJjMVl4UkhDMUY1MTQ2Sm1GUUhxem53SEpNZjM3cmpVcWFMRnBaalNseFFxOVBSMEU0RHVNMXdWMEtPajdTakUtSkF0dGUwYkZrNXNvcw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VLWJjMVl4UkhDMUY1MTQ2Sm1GUUhxem53SEpNZjM3cmpVcWFMRnBaalNseFFxOVBSMEU0RHVNMXdWMEtPajdTakUtSkF0dGUwYkZrNXNvcw?oc=5\" target=\"_blank\">What’s the Best Logo Design Software for PC? [Free & Paid]</a>&nbsp;&nbsp;<font color=\"#6",
-      "source": "Windows Report",
-      "beat": "AI Typography",
-      "publishedDate": "2026-02-20T08:00:00.000Z",
-      "category": "ui"
     },
     {
       "id": "e5caf3731ea0ce11",
@@ -10641,16 +10671,6 @@
       "category": "branding"
     },
     {
-      "id": "24a4ca83452771e6",
-      "title": "AI-supported data analysis boosts student motivation and reduces stress in physics education",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT0RLQlZDQi1xUEhOWTd0M0ExMlRTd3ZxVzl6QjVBemRmZDJsYkVqQVh6VnY1Mmo4MXpwMTdabE9nOVdiTDhDWjRYbm45SXV6RHhBTXcwUFpXMkhUMnFINnVaUnZhcUFnMFFqWEV4dTVhR2dCRVl4d3RsNFNxNWh1QUNnc2NyVmNwYjZRV2FUWV8?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNT0RLQlZDQi1xUEhOWTd0M0ExMlRTd3ZxVzl6QjVBemRmZDJsYkVqQVh6VnY1Mmo4MXpwMTdabE9nOVdiTDhDWjRYbm45SXV6RHhBTXcwUFpXMkhUMnFINnVaUnZhcUFnMFFqWEV4dTVhR2dCRVl4d3RsNFNxNWh1QUNnc2NyVmNwYjZRV2FUWV8?oc=5\" target=\"_blank\">AI-supported",
-      "source": "Frontiers",
-      "beat": "AI Design Feedback",
-      "publishedDate": "2026-01-12T17:02:51.000Z",
-      "category": "ux"
-    },
-    {
       "id": "dc45e9054a826508",
       "title": "Adobe Firefly gets GPT-Image 1.5 support, limited-time free images",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnFZbllsNUZtX0hvNExGUzBFZ09DNVNZc2o2aTRwRlQwQlk0QjFLTFhIRG1lTVEzbWxJUTQ5LUpGQ19ZRTQzVXNFR0RtNlhQWTF5RFhYV0FWZTJOd3VwNC10WUhYWTNJcG1rWGhhcmNmWVlsWE9uMkJZMmhUSjlhWDM0YURubVlMNGZINzRUa293bnN0eWxBRldXUHVQc3E3Qm1DTld4RlhmeFhpOWZ2eXZkVQ?oc=5",
@@ -11007,16 +11027,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPTGdoTkdaX2hMTzJlY1gxdUNNZTA3VTE5N2xmdURISGV4c0E2UWVuMHVVcWE0Y1RxVzFNQ056WlN3OVNlZFpBWWlWNld2R1VuVzQ5WnQ2LTdSMTVwazlrSHNnSnRZR3FDRFVvbWtvY1ZJRVpHbFBiYmI1UlRZWWV2NjV2YjZ1NEtiTTFjXzBPN1RrQXhSbmgtY29WX01BSGpnekVzNkhCODAxc2",
       "source": "Creative Bloq",
       "beat": "AI Illustration",
-      "publishedDate": "2025-12-22T08:00:00.000Z",
-      "category": "ux"
-    },
-    {
-      "id": "48f597cf538c5ec5",
-      "title": "2025: The Year in Visual Stories and Graphics",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMDI0RkdNUzd4YTNXQmNOSVk2NTV3UG13VFlRcVNGWm5pUEo4a2RKN3JTbU5Md3JUMjh3NXpVNGMxTU4wRWZJeFk1REtIQUJGQTJOZ1lpVFkwZVdKU2tBZE5SZ1IteEduejNiT0tvazRQY1ZBb1l0eGhqeVJsSVpHT3Rn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQMDI0RkdNUzd4YTNXQmNOSVk2NTV3UG13VFlRcVNGWm5pUEo4a2RKN3JTbU5Md3JUMjh3NXpVNGMxTU4wRWZJeFk1REtIQUJGQTJOZ1lpVFkwZVdKU2tBZE5SZ1IteEduejNiT0tvazRQY1ZBb1l0eGhqeVJsSVpHT3Rn?oc=5\" target=\"_blank\">2025: The Year in Visual Storie",
-      "source": "The New York Times",
-      "beat": "AI Data Viz",
       "publishedDate": "2025-12-22T08:00:00.000Z",
       "category": "ux"
     },
@@ -11391,16 +11401,6 @@
       "category": "tools"
     },
     {
-      "id": "55cf291b762ce66d",
-      "title": "Accenture and Anthropic Launch Multi-Year Partnership to Drive Enterprise AI Innovation and Value Across Industries",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQT1lreHZhVlZxZ0NFeXF5OEpaTmFxSlpMd3JjVExNamxvbnBTNEQtaHlXSmdnRXF2c0EzbXpzMGdhaTVwNmN1M1o3UHJBSTR5X200MF9kX1lkWU9TdnVyOU9meER3ekJBaktvWVltNnZ4VnhzTE9iR2dtUVhBVWRYSWRwZWlSTDQ1bWlLbHNkd2p1NXZLRG5fQVZkVkNNOGIxOUs5SnIzR0IxOFZ6c0w0RU4zbGwwSmxRcG1QaGFQTVdWNVM5Y1lOb0g0RHlEQm5wc01fRGFoVlNFTHFJcldJT2NKMkZzd3ZvNFMzNw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxQT1lreHZhVlZxZ0NFeXF5OEpaTmFxSlpMd3JjVExNamxvbnBTNEQtaHlXSmdnRXF2c0EzbXpzMGdhaTVwNmN1M1o3UHJBSTR5X200MF9kX1lkWU9TdnVyOU9meER3ekJBaktvWVltNnZ4VnhzTE9iR2dtUVhBVWRYSWRwZWlSTDQ1bWlLbHNkd2p1NXZLRG5fQVZkVkNNOGIxOUs5SnIzR0IxOF",
-      "source": "Accenture",
-      "beat": "Design + AI Tools",
-      "publishedDate": "2025-12-09T08:00:00.000Z",
-      "category": "ux"
-    },
-    {
       "id": "75311f0a5b132a6a",
       "title": "AI tools boost small business design 700%",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeHVYNDNCcnhVc1NNbzQ4X19UOHhtZi10YTBMekoyWFRvTU04WVY3blhGUzZuSDFQTFRYYnQyVDVMMWo5bTg5N0JrTUtSRG9YZHFKaTRiSHFETzVQOExjVlNUWXZ0QTNWYk4wN3JoYjBFRFUxb2JBZ2h0SjdxNkt0MkZDQ1lhQjFwWXpTQXVqU1NMN1dmdzEwWG9tMEhQUGZOVGN2ZW0xdU5uQ3BURnU0?oc=5",
@@ -11515,7 +11515,7 @@
       "title": "Can AI Create Professional Websites for Business? We Tested 8 AI Website Builders to Find Out",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdmZmZHpOWHhsMjY5ckxEZXJ3VTlvd2c4TXVxNDVod1N4RmFsUGRpTFVpU2hRck0tVk9VcmoyRnVjbjlsMC1wdm1Va1o4MkxmLXVJZUMxc2FTeEI4Z2ZtRmYyTUxyamI5LWtfM3lOejhXWURUQXJHVElvMHc5VGNsTDhxODZvNXlWMEZzektKei1MM3dESjRxSnJRNDZkOTRvUHFkbUcycU9qU19PeVphVw?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPdmZmZHpOWHhsMjY5ckxEZXJ3VTlvd2c4TXVxNDVod1N4RmFsUGRpTFVpU2hRck0tVk9VcmoyRnVjbjlsMC1wdm1Va1o4MkxmLXVJZUMxc2FTeEI4Z2ZtRmYyTUxyamI5LWtfM3lOejhXWURUQXJHVElvMHc5VGNsTDhxODZvNXlWMEZzektKei1MM3dESjRxSnJRNDZkOTRvUHFkbUcycU9qU1",
-      "source": "www.entrepreneur.com",
+      "source": "entrepreneur.com",
       "beat": "Wix AI",
       "publishedDate": "2025-12-02T08:00:00.000Z",
       "category": "ux"
@@ -11679,16 +11679,6 @@
       "beat": "Microsoft Designer",
       "publishedDate": "2025-11-25T08:00:00.000Z",
       "category": "ui"
-    },
-    {
-      "id": "312c6cce86995374",
-      "title": "8 Hidden Microsoft Office 365 Features You Need To Start Using",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JMEVqNmo4VUUzM25FbERWS3JDTjdnUndmanBGSnNSQTV2eU1JV25oQU02QlJtbkZVeU92U1JtaGpfVHhqWnl1dVhoWVBVVVc2d2g4RXQ5UmZTX1I3MTRqYXVkNjhHeWtTLW1xYllacUMwWXc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1JMEVqNmo4VUUzM25FbERWS3JDTjdnUndmanBGSnNSQTV2eU1JV25oQU02QlJtbkZVeU92U1JtaGpfVHhqWnl1dVhoWVBVVVc2d2g4RXQ5UmZTX1I3MTRqYXVkNjhHeWtTLW1xYllacUMwWXc?oc=5\" target=\"_blank\">8 Hidden Microsoft Office 365 Features You Need To S",
-      "source": "BGR",
-      "beat": "Microsoft Designer",
-      "publishedDate": "2025-11-25T08:00:00.000Z",
-      "category": "ai-tools"
     },
     {
       "id": "8ee6913f7197ee38",
@@ -11877,6 +11867,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOODZtTWZiNUhpdlNtSEhWRFozVDZxQTY1UHNyeC1ZZDFUWUhQUFIxLWVjWjF1N3Z1cWJrdnVUXy11MXViT1E2Y1FWcGZCSmxpSzc2TmhBbW5aV05DSGNqUXhVSXIyOUtqWFZnbkI1YUVhb1FPVzJHVV9tcG1tc0FTakhPWVh1UXVQc2xkem93UVV2aDJHNVRMTXhxOWpyTVF5UERWZjIwUUdTUz",
       "source": "Microsoft",
       "beat": "Design + AI Tools",
+      "publishedDate": "2025-11-18T08:00:00.000Z",
+      "category": "ux"
+    },
+    {
+      "id": "700c2ee0ef916673",
+      "title": "The Emerging Agentic Enterprise: How Leaders Must Navigate a New Age of AI",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM1RkRkpEa2hFRjRCbW95eGNicWVRSmUtanNWRlp1WENZU3NEMXNYanZsZm15UXpyQ25hVWZyd0VpTUJDTktxNlNTaW1xOS05SFhQRGhBOF9xTWx0b2FMXzREVmZzUGhUeHpzR1dfOHRMNWtPejYtR1BHbjNScUpqdXJDMGZWMzN2TzBBQzB2eFRXQVQzSFNDaFQtNDlJdWszRW0yVk9oMW5pNW5laTk5TjlPTU0xN1ppQllVVw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOM1RkRkpEa2hFRjRCbW95eGNicWVRSmUtanNWRlp1WENZU3NEMXNYanZsZm15UXpyQ25hVWZyd0VpTUJDTktxNlNTaW1xOS05SFhQRGhBOF9xTWx0b2FMXzREVmZzUGhUeHpzR1dfOHRMNWtPejYtR1BHbjNScUpqdXJDMGZWMzN2TzBBQzB2eFRXQVQzSFNDaFQtNDlJdWszRW0yVk9oMW5pNW",
+      "source": "MIT Sloan Management Review",
+      "beat": "AI Design Feedback",
       "publishedDate": "2025-11-18T08:00:00.000Z",
       "category": "ux"
     },
@@ -12081,16 +12081,6 @@
       "category": "ux"
     },
     {
-      "id": "607367320dffe444",
-      "title": "Keine Angst vor Claude's Unterbrechung: Doubao's Programmier-Modell erstellt in 5 Minuten eine \"Minecraft\"-Kopie für nur 0,2 Yuan!",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JWExjeGFtMEpIZXR2SlV2VXZiYlkwWF9UVXBBNjg2aXQ1MF95YzRVWW5xVVFMUkxWbGxSdHRFZ3lCYUVKYlBqbXhNdWNPVjgzTW9N?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JWExjeGFtMEpIZXR2SlV2VXZiYlkwWF9UVXBBNjg2aXQ1MF95YzRVWW5xVVFMUkxWbGxSdHRFZ3lCYUVKYlBqbXhNdWNPVjgzTW9N?oc=5\" target=\"_blank\">Keine Angst vor Claude's Unterbrechung: Doubao's Programmier-Modell erstellt in 5 Minuten eine ",
-      "source": "36 Kr",
-      "beat": "Claude AI Design",
-      "publishedDate": "2025-11-11T08:00:00.000Z",
-      "category": "ui"
-    },
-    {
       "id": "094204ea2aca1504",
       "title": "No Need to Worry About Claude's Supply Cutoff: Doubao's Programming Model Can Create a \"Minecraft\" Replica in 5 Minutes for Just $0.2",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xWUZway1TOFg4blJfb0xkbGkydTU1WHRlWTdpUUdDOHFtVnZ6TkViVm1pcWJfakd3U0hzUG1QWWtHMmt1bmNvNFcyaFFiVWliSHZB?oc=5",
@@ -12129,6 +12119,26 @@
       "beat": "AI Branding",
       "publishedDate": "2025-11-10T08:00:00.000Z",
       "category": "ui"
+    },
+    {
+      "id": "a5e3520b6e8fa90f",
+      "title": "Gamma hits $2.1B valuation with $100M ARR in AI presentation race",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZTJtUlFlc1FLNS1wYVFMZHNiRWQ5cWtUMUtWMlo2M25vLTV5RV9wTUppcl80NnZTSVpKeWFnYjlQa3REYUJoUDVuU1pSeFNnZjFpSUg4ajc5cDRYOWRXLU04SndHNElRNUZrN3FiYnN0R1ZIWDU5QXpLOHNDYS13Q0xNUzgwa2pWQWlHVFR3Qmk3MHRaaTNjSkpPekk?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNZTJtUlFlc1FLNS1wYVFMZHNiRWQ5cWtUMUtWMlo2M25vLTV5RV9wTUppcl80NnZTSVpKeWFnYjlQa3REYUJoUDVuU1pSeFNnZjFpSUg4ajc5cDRYOWRXLU04SndHNElRNUZrN3FiYnN0R1ZIWDU5QXpLOHNDYS13Q0xNUzgwa2pWQWlHVFR3Qmk3MHRaaTNjSkpPekk?oc=5\" target=\"_bla",
+      "source": "The Tech Buzz",
+      "beat": "AI Presentation",
+      "publishedDate": "2025-11-10T08:00:00.000Z",
+      "category": "ux"
+    },
+    {
+      "id": "e5fcd9806dabe112",
+      "title": "Google Maps releases new AI tools that let you create interactive projects",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFZ0WUQ3Z2E3akVicE04azQwS1JKRGpIS2RwcTl4bDIxd2EtSjYtY080emM3NURuN0tzWWpCNWRCVTFLWnZIc0xvR0pDaVdIVUNZM09NMjd2Sl9nWFBtWVF0eEJVNDJxdU8ycHJ4ajEwbGVRWWRRTUFxVjJDQ3lOMks1TDQ1VUc1VlJTUU0xR0o2YjIyNGNOZ3k3a09YSGhHMVVkaVZXUkhlZ28?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFZ0WUQ3Z2E3akVicE04azQwS1JKRGpIS2RwcTl4bDIxd2EtSjYtY080emM3NURuN0tzWWpCNWRCVTFLWnZIc0xvR0pDaVdIVUNZM09NMjd2Sl9nWFBtWVF0eEJVNDJxdU8ycHJ4ajEwbGVRWWRRTUFxVjJDQ3lOMks1TDQ1VUc1VlJTUU0xR0o2YjIyNGNOZ3k3a09YSGhHMVVkaVZXUkhlZ2",
+      "source": "TechCrunch",
+      "beat": "AI Prototyping",
+      "publishedDate": "2025-11-10T08:00:00.000Z",
+      "category": "ux"
     },
     {
       "id": "a74429ef737fba74",
@@ -12326,16 +12336,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOUs3YWEtNUppNzNSWUdwbk1qOFJUdzJoVExYQzd3aVRDeUxYRWtFNUpMTmVrbnZxaFNPWkVMbkRQODJheFZUX203aW5vQUtHRDNZclZqTTFHRW9vTUxBdXJvZHJEc2tyZmlIMWRGa1N4d0hlM2VoanllSEYzOXB5T0EzUk1LOHRVZ2Zr?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOUs3YWEtNUppNzNSWUdwbk1qOFJUdzJoVExYQzd3aVRDeUxYRWtFNUpMTmVrbnZxaFNPWkVMbkRQODJheFZUX203aW5vQUtHRDNZclZqTTFHRW9vTUxBdXJvZHJEc2tyZmlIMWRGa1N4d0hlM2VoanllSEYzOXB5T0EzUk1LOHRVZ2Zr?oc=5\" target=\"_blank\">Figma's rival, Affi",
       "source": "디자인 나침반",
-      "beat": "Figma AI",
-      "publishedDate": "2025-10-31T07:00:00.000Z",
-      "category": "tools"
-    },
-    {
-      "id": "1183634066071d1d",
-      "title": "Canva Rolls Out AI-Powered Creative OS, Makes Affinity Free for All",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM3JaTzEtVjJxNzVTdEYxRzBxVzM1WTduUjFUaHk5RUlPZ0p4bm0yMlI3ejRlNWpoQTFHV2FEQlVqMS1vbUhIZDBIMGlndVFqQmsxbTYydGF1MHUxV1ZkX2FQR20zMEZFWlRtM2JsSWNTNTJId2lSRG5QaGFyRXN6dUhBMlNtRkRjOS0xY0JJVUM4TThhQ255U1dQNDhJdjJwQkNvbWpTODlESElvRVI0di1B?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQM3JaTzEtVjJxNzVTdEYxRzBxVzM1WTduUjFUaHk5RUlPZ0p4bm0yMlI3ejRlNWpoQTFHV2FEQlVqMS1vbUhIZDBIMGlndVFqQmsxbTYydGF1MHUxV1ZkX2FQR20zMEZFWlRtM2JsSWNTNTJId2lSRG5QaGFyRXN6dUhBMlNtRkRjOS0xY0JJVUM4TThhQ255U1dQNDhJdjJwQkNvbWpTODlESE",
-      "source": "Analytics India Magazine",
       "beat": "Figma AI",
       "publishedDate": "2025-10-31T07:00:00.000Z",
       "category": "tools"
@@ -12631,16 +12631,6 @@
       "category": "ux"
     },
     {
-      "id": "e009dc312f3bd70c",
-      "title": "5 Ways Design Professionals Can Use AI",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSklsbHRubFpqZVFKZlRNcnN3NXowOWQ1MFZQVUdyV0t1RXNSVEd1bVFnZXNUU2U3U0Ywc21aWTk4MENTNDlHbXl2WUUxZDFIc2l4bnlQQkNUSkVUdjZWR2drTEFlU3pGajV2SkR6MkFxVXJ2ZTBpY1VvM2xhYUIwQUlnajZ4U0lReGphckc1dw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOSklsbHRubFpqZVFKZlRNcnN3NXowOWQ1MFZQVUdyV0t1RXNSVEd1bVFnZXNUU2U3U0Ywc21aWTk4MENTNDlHbXl2WUUxZDFIc2l4bnlQQkNUSkVUdjZWR2drTEFlU3pGajV2SkR6MkFxVXJ2ZTBpY1VvM2xhYUIwQUlnajZ4U0lReGphckc1dw?oc=5\" target=\"_blank\">5 Ways Design",
-      "source": "Midwest Design",
-      "beat": "Creative AI",
-      "publishedDate": "2025-10-28T07:00:00.000Z",
-      "category": "ux"
-    },
-    {
       "id": "5cf05a5ab841a08e",
       "title": "Inside Adobe’s AI Strategy: Can It Outpace Rivals In The Creative AI Race?",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeER5dDJodFV2cXdEMUxtMmIydDFQVV8yUzFsd2pFS1VyNENmQm5LeFFNY3pvWnJDalhySVRMUmh3ZVRoQkVTUkJJZmRHQy1mcERZSF9yTTYxUGZrTWMzT3FpSnl6VWZBU3JYUG1IZzZRSFRuNUM0Q043SXV3RHR3ZHdTMVRhTEZkMy1wSElIellOcWhqTldQTy1Wc0ZPSFJCUDVyRmZMbndMYWxwc3pVdXdsa2ZDWXZtb2JjLUV5cw?oc=5",
@@ -12649,16 +12639,6 @@
       "beat": "Creative AI",
       "publishedDate": "2025-10-28T07:00:00.000Z",
       "category": "tools"
-    },
-    {
-      "id": "fa5baff1b14f4aa0",
-      "title": "11 new ways to accelerate your creative process with Creative Cloud",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjlnNlZESFY1TWE2OTlzTlRpYmMwS0tPQVFVWDFPeWVCTklSMmMyNHdEd3djRk4wbjJCY1FrQkdDTEZaRkJRb0pVMXZaeUZnbFBoZHQ1Q1B5MU8yUDlJUFh5TEVsbnJkUWpTeFNrTEdXX01ub2c0U0ljeW0wNHVXSVNOSXlsc2tvb1JsNkJlS0lMWWFyZmNYWGxuaUFCMmh1aWh3dE15aw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjlnNlZESFY1TWE2OTlzTlRpYmMwS0tPQVFVWDFPeWVCTklSMmMyNHdEd3djRk4wbjJCY1FrQkdDTEZaRkJRb0pVMXZaeUZnbFBoZHQ1Q1B5MU8yUDlJUFh5TEVsbnJkUWpTeFNrTEdXX01ub2c0U0ljeW0wNHVXSVNOSXlsc2tvb1JsNkJlS0lMWWFyZmNYWGxuaUFCMmh1aWh3dE15aw?oc=",
-      "source": "Adobe",
-      "beat": "Creative AI",
-      "publishedDate": "2025-10-28T07:00:00.000Z",
-      "category": "ux"
     },
     {
       "id": "5765c5d5eabaf79f",
@@ -13039,16 +13019,6 @@
       "beat": "Design + AI Tools",
       "publishedDate": "2025-10-06T07:00:00.000Z",
       "category": "ui"
-    },
-    {
-      "id": "18b58fceeb81d76c",
-      "title": "From blueprint to breakthrough: HubSpot launches 200+ products to drive growth with hybrid human-AI teams",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OUXNwcHo5T2tvZUxSbnFpUm16czlWa2tTd1BLV3VMVGRDVHRmc0lWU0V5V25sV0dmLXZDRHJxdk1tcm9yYnR6cjU4WnNOOVNJYWJnNlNibGx0WFBVd2pmZXdhUTYtNjg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OUXNwcHo5T2tvZUxSbnFpUm16czlWa2tTd1BLV3VMVGRDVHRmc0lWU0V5V25sV0dmLXZDRHJxdk1tcm9yYnR6cjU4WnNOOVNJYWJnNlNibGx0WFBVd2pmZXdhUTYtNjg?oc=5\" target=\"_blank\">From blueprint to breakthrough: HubSpot launches 200+ products to dr",
-      "source": "HubSpot",
-      "beat": "Design + AI Tools",
-      "publishedDate": "2025-10-06T07:00:00.000Z",
-      "category": "ux"
     },
     {
       "id": "c32ad12397248226",
@@ -13551,6 +13521,16 @@
       "category": "ai-tools"
     },
     {
+      "id": "5e40916135099cdf",
+      "title": "LogoAI Launches Brand-New AI Logo Generator Powered by Google’s Nano Banana, Ushering in a New Era of Smart Branding",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeEhLcHE4WTBJTmRQcXk3ZlFFMi1DWGtUdUsxbk9VckQ1cmRnXzRUWnRoeXRCZGpUdE1DbTBwSjVWVHZRTDg1VXpiQWZNem1KVmVseVBUNzVsNUJHV1hsTDlIMGZqX2hrbXlheEtrN0Itenl3bkl1SjZpM1NPZVpyNjBkSW1uT1B6VVNnQ2NONHlsWk1leVgxX0RCaFJoelY0dFh0UHN2cXlxNlJTQWp2SFpsNHVRU1FrLVVRbmVPaUwtNnRIb1VqS2VqVnZ5Qk52VUk4TW5tbWNuUGpwTU1WN1psRVM2cWxyTkdpQ1R2a1dLb0lvUS00bjJYZ1hUN3M?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeEhLcHE4WTBJTmRQcXk3ZlFFMi1DWGtUdUsxbk9VckQ1cmRnXzRUWnRoeXRCZGpUdE1DbTBwSjVWVHZRTDg1VXpiQWZNem1KVmVseVBUNzVsNUJHV1hsTDlIMGZqX2hrbXlheEtrN0Itenl3bkl1SjZpM1NPZVpyNjBkSW1uT1B6VVNnQ2NONHlsWk1leVgxX0RCaFJoelY0dFh0UHN2cXlxNl",
+      "source": "Courier &amp; Press",
+      "beat": "AI Logo Design",
+      "publishedDate": "2025-09-16T07:00:00.000Z",
+      "category": "ux"
+    },
+    {
       "id": "af578965c4a57acd",
       "title": "How To Leverage Marketing And Design For A Successful Product Launch",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVFdZUzlNZjRTMms4UUV4dHNITkp5UWtlWGZvUjJWRl9NVDFqT1Q0bnlsck9fMFdXc0k3STh0ZnZoQzh2UUFONzVyZ01xQlk1THZ3VUxUZ19reG9hY1dvTFNrb2V0Yko2NFBRLVltOEQ5TWhFQjlzeGhtck1VbGxPeGJMMS03cTBzRWF2SEdKc08zNHdHb3RkT1ZxeWl4R3dYMGo4UTdRWVFaZVJNUlgxZ0pfUTd6UQ?oc=5",
@@ -14041,6 +14021,16 @@
       "category": "tools"
     },
     {
+      "id": "8d55612705dd49ae",
+      "title": "I Found a Free AI Animation Tool That Turns Ideas Into GIFs Instantly",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mR1hrUzEyeFJEZGl0NmJudnR5YVRfMWFrdVA4bDFiYUdYeE13U1pvSGJtaHEyeG9fS2E3Z0ZabnFsZmRRSzdkcUZTak9IWVc5dk5Vc0RPSm9qZVBfd3MwUnRjaw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mR1hrUzEyeFJEZGl0NmJudnR5YVRfMWFrdVA4bDFiYUdYeE13U1pvSGJtaHEyeG9fS2E3Z0ZabnFsZmRRSzdkcUZTak9IWVc5dk5Vc0RPSm9qZVBfd3MwUnRjaw?oc=5\" target=\"_blank\">I Found a Free AI Animation Tool That Turns Ideas Into GIFs Instantly</a>",
+      "source": "MakeUseOf",
+      "beat": "AI Motion Design",
+      "publishedDate": "2025-08-21T07:00:00.000Z",
+      "category": "motion"
+    },
+    {
       "id": "357006b15ec5fd50",
       "title": "AI Adoption Is Surging in Advertising, but is the Industry Prepared for Responsible AI?",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN0tpbjBoeHBpbUZMQ1JmNjJ3cmJ0dWstMGpjOXRjSFI1OWhVc0hhSHNtUXRWeml1NFo5UDY2NWVOOXQ3Z0RmZ3FzLVVTOFo2eUFNRTZVc0JhdEZDY0QyWkhwb3FaSmhTWHBld0FtM2dmNmY2YVJjMW5qVlpOYm5OOGIxVnZ5cEJuVFVpcG5JNlptaWFPT1NOZ3VfTHhUa0lnVTUwVDRTYWY1RURBUnpiZmlJc2dzZw?oc=5",
@@ -14271,6 +14261,16 @@
       "category": "ui"
     },
     {
+      "id": "341c0422bce8770a",
+      "title": "I earn up to $20,000 a month by vibe coding products to sell online. It's saving me weeks of time.",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZTVNX1VJQVlISnZzM3ZPUEJqWlJxMGp6V0JWa3JRTWZyTDFUZ0pEZ091bDlzV2FFb0VxQnlGRGdTLVJ2cUdiU1lBbkZ0cUEtRmExenV3U0JrM2VMYjV2MVY1U3JnZUxlS21NSEQwaFhrTndic1NHdk9ibVZ1VktSTG5wYnRqSGoyc2NxdHBoTFpuUQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPZTVNX1VJQVlISnZzM3ZPUEJqWlJxMGp6V0JWa3JRTWZyTDFUZ0pEZ091bDlzV2FFb0VxQnlGRGdTLVJ2cUdiU1lBbkZ0cUEtRmExenV3U0JrM2VMYjV2MVY1U3JnZUxlS21NSEQwaFhrTndic1NHdk9ibVZ1VktSTG5wYnRqSGoyc2NxdHBoTFpuUQ?oc=5\" target=\"_blank\">I earn up",
+      "source": "Business Insider",
+      "beat": "AI UX Design",
+      "publishedDate": "2025-08-05T07:00:00.000Z",
+      "category": "ux"
+    },
+    {
       "id": "4b5fec020e87c4ea",
       "title": "AI Platform UI Tools: BrainAI UI Kit Speeds Up AI Web App Design With 50+ Screens",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84cTJ2czVsNzhkd3NhUmZSOEVUclp4QzR5WmdBVU1iTjRIZ0V0N09mU0VoWjNpbi1EZVdSUk93RTB5RnVoYkJCaTRrZWVsdU1RWFhkcHl2cE93cTVEd2c?oc=5",
@@ -14419,16 +14419,6 @@
       "beat": "Design + AI Tools",
       "publishedDate": "2025-07-29T07:00:00.000Z",
       "category": "ui"
-    },
-    {
-      "id": "79213068a8418d00",
-      "title": "A New App That’s Using AI to Change Everything You Know About Development",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWE5kdFBPN1hBR3FWVzNHSzJ5eXliclhjTzNIdnNVeUgyTFRJeGxQRURsX3haOTFzMnM4SzVOV2ZGYUpGMVZ5NTZzTl9aREQxU3dEU195XzNCdnJBbS13Um4xcjk3bnU4SjJ2cGZid2hRaEk4NnZGdFhtQ3hlSl9kMU1pa240bFMtNXFaejRSRXdCeFhsZVp4WE9KaGNLcFJG?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPWE5kdFBPN1hBR3FWVzNHSzJ5eXliclhjTzNIdnNVeUgyTFRJeGxQRURsX3haOTFzMnM4SzVOV2ZGYUpGMVZ5NTZzTl9aREQxU3dEU195XzNCdnJBbS13Um4xcjk3bnU4SjJ2cGZid2hRaEk4NnZGdFhtQ3hlSl9kMU1pa240bFMtNXFaejRSRXdCeFhsZVp4WE9KaGNLcFJG?oc=5\" target=",
-      "source": "Women Love Tech",
-      "beat": "AI Style Guide",
-      "publishedDate": "2025-07-28T07:00:00.000Z",
-      "category": "tools"
     },
     {
       "id": "b20bc7958d6678c4",
@@ -14661,6 +14651,16 @@
       "category": "ai-tools"
     },
     {
+      "id": "ab70fa18d9a566db",
+      "title": "Reimagine Your Design Workflow with Adobe Illustrator’s Generative Expand",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSmZCQzJwRnI5ZWRoV2drZjlrYU5la1VnTXZoUGpXdWw2ZVhNN19ybENpTEJBU2QzQlZoZHJFN010Yi1hcGs3bC1NV21HdjZacFlDNm44UGJnd2QzS0NtT3FIVFp2U3JUaFNweHh6OVZNYlBBM3JfUkhydUZaZVhvX3JBUDlCUzNVTnNIaVVCazg?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPSmZCQzJwRnI5ZWRoV2drZjlrYU5la1VnTXZoUGpXdWw2ZVhNN19ybENpTEJBU2QzQlZoZHJFN010Yi1hcGs3bC1NV21HdjZacFlDNm44UGJnd2QzS0NtT3FIVFp2U3JUaFNweHh6OVZNYlBBM3JfUkhydUZaZVhvX3JBUDlCUzNVTnNIaVVCazg?oc=5\" target=\"_blank\">Reimagine Yo",
+      "source": "Softonic",
+      "beat": "Creative AI",
+      "publishedDate": "2025-07-18T07:00:00.000Z",
+      "category": "tools"
+    },
+    {
       "id": "d89425c573683fd4",
       "title": "Behind the scenes: How user feedback is shaping ScienceDirect AI",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYTlZZzJ1My1tUEphODd2UzRIQ3Y1dHBzY3FVbmkwamtPWGZSeUlnYl9fYjMtakZRdURZSG4zSElRZndsejJ1d3BSVzAyejlkVE5GOUNFNW43amxDUjJaQjUzaW1IN1YyQWFpOTkyWjVHR05hNGJSSnZxVmZFUzV6dno3WDFab0hOT3J2eXVPU1RtRm1mTE12aXpWM1g?oc=5",
@@ -14716,7 +14716,7 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zN1M3SVdrUWtXUU1VVnpTdFNKb2NwUEYxbFF3Z21CVWttbm1sTE9DaHJIdEFjSmRzcHUyZXB0WE11Y3BYdzFFa29rc2o2RDRHSmxjend5VTJIUlhMblVSemRwWDlkUms?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zN1M3SVdrUWtXUU1VVnpTdFNKb2NwUEYxbFF3Z21CVWttbm1sTE9DaHJIdEFjSmRzcHUyZXB0WE11Y3BYdzFFa29rc2o2RDRHSmxjend5VTJIUlhMblVSemRwWDlkUms?oc=5\" target=\"_blank\">Top Graphic Design Skills for Career Growth in 2026</a>&nbsp;&nbsp;<",
       "source": "Jaro Education",
-      "beat": "Lottie AI",
+      "beat": "AI Motion Design",
       "publishedDate": "2025-07-15T07:00:00.000Z",
       "category": "motion"
     },
@@ -15259,16 +15259,6 @@
       "beat": "Canva AI",
       "publishedDate": "2025-06-11T07:00:00.000Z",
       "category": "tools"
-    },
-    {
-      "id": "ed0aba4c7f1b09a3",
-      "title": "Outset raises $17M for AI-led market research",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdHl4SGMwS2p0RHZmT3lXRm8zZU0zeGtFX1hyU2xXMWZ0U1NvSWtMOTRGZkxlcUlia1dHTGNKTndreHdoNTVqODEyZlNlUG9jdkFJUGFiLWZhYjQ1SWNZSXN6bVNhQUVSYkVna2xwU09Pa3V5Z0xOemhYa0dHdVE4MTNBVGFNeWs0ejRfcjZIbXJ3NnU0NUZvN1ZBRk9DREtJZTRHcHdyaV9KQmptUlhKalJDSkxfXzB5SE50cDhBVUthOGM?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdHl4SGMwS2p0RHZmT3lXRm8zZU0zeGtFX1hyU2xXMWZ0U1NvSWtMOTRGZkxlcUlia1dHTGNKTndreHdoNTVqODEyZlNlUG9jdkFJUGFiLWZhYjQ1SWNZSXN6bVNhQUVSYkVna2xwU09Pa3V5Z0xOemhYa0dHdVE4MTNBVGFNeWs0ejRfcjZIbXJ3NnU0NUZvN1ZBRk9DREtJZTRHcHdyaV9KQm",
-      "source": "VentureBeat",
-      "beat": "AI UX Research",
-      "publishedDate": "2025-06-11T07:00:00.000Z",
-      "category": "ux"
     },
     {
       "id": "36eb97286d285f4d",
@@ -16301,6 +16291,16 @@
       "category": "ux"
     },
     {
+      "id": "f6831bd422388845",
+      "title": "The revolution of 2D animation arrives thanks to Adobe's AI",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQekVCNHJQMV9GUkdma1R5Q001RFhEV1RES2ZLczZxa0M1NUkxeXNHZGhSNHY2dzNSNzUtRUNFS3RjdlJFZVMwQWxNTkN0M2JKMld1M3lNYmRwb0thWlpTUzVSZXNRWVVPQURLeVk2Rmp6Wm53TFBweFNjOHVmdmo3TkhiQmh0RlpaN0RVUXdkV1ZTclF4c2c?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQekVCNHJQMV9GUkdma1R5Q001RFhEV1RES2ZLczZxa0M1NUkxeXNHZGhSNHY2dzNSNzUtRUNFS3RjdlJFZVMwQWxNTkN0M2JKMld1M3lNYmRwb0thWlpTUzVSZXNRWVVPQURLeVk2Rmp6Wm53TFBweFNjOHVmdmo3TkhiQmh0RlpaN0RVUXdkV1ZTclF4c2c?oc=5\" target=\"_blank\">The ",
+      "source": "Softonic",
+      "beat": "AI Motion Design",
+      "publishedDate": "2025-04-23T07:00:00.000Z",
+      "category": "tools"
+    },
+    {
       "id": "8e730f9817404afc",
       "title": "Framer Creator Micro 2 puts a very analog spin on the micro keyboard design",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVkRvXzNpRlhReUhJVHFIcWdqYnRmTm5FbU9aYzIyYnlZeXJmY2Fnc0JhZ25pZ2JLclJnTHRjNzdOZkxBdGN0YlhPbDVjM1dJcjBSTHBXZ01BLUd2cFM2NVVoY2EzUjZVOTlkY3lOX2VNb0NZQld1cE83NXlSazh3SkF6QWFiSktLOGk2TVVoeGRQUGJBQ0dmOGVKRk9ha3ZjT3IzV1EyQ2E1eGc2Ylp3VlczNE82d9IBuwFBVV95cUxPMGRMNUNnVnd0amE3VUFxRmRBU1Z2T011c1hpa3NEQ3F1YUVHUl9fZmFSc3pJQUVXTzlKOWY0cEhUQTJnbGQwcW1PZF9fdThZUFQzWEFReVQzWE1DZm8yeG1EdkpVc1ZWZVlEdzRtZ1hjU2plTFhBYW1tekgxQ203OU8wV2xjWEIzV21VdVJSeXl5MXlnaUVza0o4Ty13S0Q1bURud1ZQZ2VkcEV5aXNoQ0pYXzhORnFIWVE4?oc=5",
@@ -16499,16 +16499,6 @@
       "beat": "AI Prototyping",
       "publishedDate": "2025-04-10T07:00:00.000Z",
       "category": "tools"
-    },
-    {
-      "id": "a42e98bddf7e738a",
-      "title": "Top 10 AI Video Generators in 2025",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9seE5iQnNpOFptSUNVY2dXR1F3Um1BZzBhekx2dUtmdzVoeVFVeFJkY0E3blRicU1DRHpkZ0N6S295VWh2ZTlWVXByYjJ5SWNTUm92YnVPRC1Jb205Q0dWUTM3RlBUaWtfUHc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9seE5iQnNpOFptSUNVY2dXR1F3Um1BZzBhekx2dUtmdzVoeVFVeFJkY0E3blRicU1DRHpkZ0N6S295VWh2ZTlWVXByYjJ5SWNTUm92YnVPRC1Jb205Q0dWUTM3RlBUaWtfUHc?oc=5\" target=\"_blank\">Top 10 AI Video Generators in 2025</a>&nbsp;&nbsp;<font color=\"#",
-      "source": "Daily Trust",
-      "beat": "Runway ML",
-      "publishedDate": "2025-04-09T07:00:00.000Z",
-      "category": "ui"
     },
     {
       "id": "fee2426ca26387d0",
@@ -17501,6 +17491,16 @@
       "category": "ux"
     },
     {
+      "id": "711656a051542c6b",
+      "title": "The New Black Review: How This AI Is Revolutionizing Fashion",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxSW1zWkpldlRDQ0QwQXlJdzU4QmpLQ2lZZkZMNlNROFF1X3hFbTlQR2ZHTFZ0UUdfRFdCRDlrZE1PbFZaRWRNTjlXckF6eWc5ZHo3MA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxSW1zWkpldlRDQ0QwQXlJdzU4QmpLQ2lZZkZMNlNROFF1X3hFbTlQR2ZHTFZ0UUdfRFdCRDlrZE1PbFZaRWRNTjlXckF6eWc5ZHo3MA?oc=5\" target=\"_blank\">The New Black Review: How This AI Is Revolutionizing Fashion</a>&nbsp;&nbsp;<font color=\"#6f6",
+      "source": "Unite.AI",
+      "beat": "Creative AI",
+      "publishedDate": "2025-02-06T08:00:00.000Z",
+      "category": "ui"
+    },
+    {
       "id": "5d68127296000484",
       "title": "What Is Human In The Loop (HITL)?",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HRlQweEUxdDEwYU9IZXJoZHZZMmh4NVlpYmxsaWpKWXhGTEV4ci1HMGtpLWRUaU13UHRjX1phTFIwdm9JRThoVFNzQ2hnMHhFZ3dTbTdGLU1HTlZaUkV3?oc=5",
@@ -18011,16 +18011,6 @@
       "category": "branding"
     },
     {
-      "id": "065092eb7f04b694",
-      "title": "PepsiCo's Vilosha Soni on data-driven marketing • The case for rebranding AI • Thu 05 Dec 2024",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZEFVclVxMGcxVkdRRUl1aXdTcFJrX2o0dEl3WE5xYkZzczRsdm5TYVhZNWZqODNFZEY2eW5YNWlQM3E2RW5ZdzZnSEtuSDBSWTlMTnZ2OV80QWFXZ1FTNklpVG1SRnJjMmxhLVB6MkRuY0RSemxXUFotRXlXTTlsd1N2VlRuRi1iM1pwVXlKWjhqcFI0TUdiREp5bEFOT0dETXZZNVJTV3R2alo0T0RsOTdpXzVvZDU4ZlNKYU5LRVFBeE0?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZEFVclVxMGcxVkdRRUl1aXdTcFJrX2o0dEl3WE5xYkZzczRsdm5TYVhZNWZqODNFZEY2eW5YNWlQM3E2RW5ZdzZnSEtuSDBSWTlMTnZ2OV80QWFXZ1FTNklpVG1SRnJjMmxhLVB6MkRuY0RSemxXUFotRXlXTTlsd1N2VlRuRi1iM1pwVXlKWjhqcFI0TUdiREp5bEFOT0dETXZZNVJTV3R2al",
-      "source": "MarkLives.com",
-      "beat": "AI Marketing Design",
-      "publishedDate": "2024-12-05T08:00:00.000Z",
-      "category": "ux"
-    },
-    {
       "id": "9ab127340c60bf65",
       "title": "The Ultimate Guide with Top Prompts for AI Image Generation with DALL-E, MidJourney, Flux &amp; Mystic in 2024",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMFhrN3BIa0pPUHNnQ1dBTVBtc0puXzJaVTFWX1RvRkVvNnhwcG9nQ1d2dG9RZ3R3dWtnLS1NeDNlcEhCYzdWZVRndmlTT1lILWdzQ09JQUJQZG5Eb1hzeEE2VWR4T0pGdDRsVUN2YzFqQnJ1OFphbDZzYTNLeHhPVnlNWlVpUnN4Sk5zRU0yekFyazd4OVZ4Y2NDbTY5Q240QW9Ta2VTTjFwb3d2WFltcldxakFzSy1PUUxCTFp3dlo?oc=5",
@@ -18131,6 +18121,16 @@
       "category": "ux"
     },
     {
+      "id": "c0235fbbebcc67a1",
+      "title": "Building AI trust: The key role of explainability",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQncyYUI5ZEVKWXBOM0lDY3FVZl9VQkM0b25QSnZpU2N0dUd3eGdKNHNuNUZIR2JpUXNNUjRVR0R4TlBnZDFlNkY3MVJBZm1tV2VITEtUeTB2MEdXQ1FaYkJ6ZlFyRHRCVTdSZWM3TmxsSm9BU1IwaDlReWpzOWRDbFYtZTF2Y0w0UjZMX1dYMVUyejVRLUpyQUVVaFN2cXNoVU5sT3I3VTNsUXlBc0xkUlln?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPQncyYUI5ZEVKWXBOM0lDY3FVZl9VQkM0b25QSnZpU2N0dUd3eGdKNHNuNUZIR2JpUXNNUjRVR0R4TlBnZDFlNkY3MVJBZm1tV2VITEtUeTB2MEdXQ1FaYkJ6ZlFyRHRCVTdSZWM3TmxsSm9BU1IwaDlReWpzOWRDbFYtZTF2Y0w0UjZMX1dYMVUyejVRLUpyQUVVaFN2cXNoVU5sT3I3VTNsUX",
+      "source": "McKinsey &amp; Company",
+      "beat": "AI UX Research",
+      "publishedDate": "2024-11-26T08:00:00.000Z",
+      "category": "ux"
+    },
+    {
       "id": "4e6bf09c3b069143",
       "title": "Awesome Free MidJourney Alternative : Unlimited Image Generation",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYRGo0LWllQmx5ZGFSVzE0YklnQm1qVDR5M0g2MzdtUXhELWE4bElMY3BfcUhHZjZrQWpJc2NYVEQyODJOdlBaQlRiWmtBeFYzdU5IUUU3UkZBNVJuTHhrLVkyeDNHT19BWFBxd04zZG1WUQ?oc=5",
@@ -18219,6 +18219,16 @@
       "beat": "Sketch AI",
       "publishedDate": "2024-11-10T08:00:00.000Z",
       "category": "tools"
+    },
+    {
+      "id": "170beaa8380d5673",
+      "title": "Generating Responsive Image Assets with Photoshop CC 2014",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44LVNKT0JZMGJLSURwSEMyeUduazJicTBKYzc5UFBHMERCOHZOczllQ0ZsRElEeEItLVFEVEtuc2lVU3k3cG9kbzV2bm01cUlkaGVETmhGTGFKeTZZd1hlcVRiMkxJcjNtWDJCZjRsOUdzZWR4VWx2dg?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE44LVNKT0JZMGJLSURwSEMyeUduazJicTBKYzc5UFBHMERCOHZOczllQ0ZsRElEeEItLVFEVEtuc2lVU3k3cG9kbzV2bm01cUlkaGVETmhGTGFKeTZZd1hlcVRiMkxJcjNtWDJCZjRsOUdzZWR4VWx2dg?oc=5\" target=\"_blank\">Generating Responsive Image Assets with Photo",
+      "source": "SitePoint",
+      "beat": "AI Icon Design",
+      "publishedDate": "2024-11-07T08:00:00.000Z",
+      "category": "ui"
     },
     {
       "id": "06f1989796d7cbbe",
@@ -18311,14 +18321,14 @@
       "category": "tools"
     },
     {
-      "id": "fcc392499076a726",
-      "title": "Interior Design: AI Tools According to Planner 5D",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR0pxX0RFU3NiallUejNwZXZ4Y0xfSUpXaThDLXRqU2xrRDg0Z0taOUEzMl9kZGdhSUlwYS04TFlFVnRheWpIOHFEY1BwUzRqdEpDS0l2Q0VLQS1DZW5neVJxelBlMzl6cWg0cmQ4cVFwTFdyRVp2NS1ZSDRqcS14Nzdn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNR0pxX0RFU3NiallUejNwZXZ4Y0xfSUpXaThDLXRqU2xrRDg0Z0taOUEzMl9kZGdhSUlwYS04TFlFVnRheWpIOHFEY1BwUzRqdEpDS0l2Q0VLQS1DZW5neVJxelBlMzl6cWg0cmQ4cVFwTFdyRVp2NS1ZSDRqcS14Nzdn?oc=5\" target=\"_blank\">Interior Design: AI Tools Accor",
-      "source": "ArchiExpo e-Magazine",
-      "beat": "Creative AI",
+      "id": "b2ead564e0621eb5",
+      "title": "8 Mac-Exclusive Apps You Won’t Find on Windows",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03bHhBTXR6S0Rra1A1OGp6TnctR2RuYmdUS1BEcElDbklkQ1I1YkNzd1R2YWxFYzYtNEd1TFRGekEzZ2pFeUlsWmZRcFJqcXpzZkhPWDBUajFhVFhja0p3WHNVQkVUMGU2U2hsTjVpbGFGM1hLUTJsZWN3?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE03bHhBTXR6S0Rra1A1OGp6TnctR2RuYmdUS1BEcElDbklkQ1I1YkNzd1R2YWxFYzYtNEd1TFRGekEzZ2pFeUlsWmZRcFJqcXpzZkhPWDBUajFhVFhja0p3WHNVQkVUMGU2U2hsTjVpbGFGM1hLUTJsZWN3?oc=5\" target=\"_blank\">8 Mac-Exclusive Apps You Won’t Find on Wind",
+      "source": "MakeUseOf",
+      "beat": "Sketch AI",
       "publishedDate": "2024-11-01T07:00:00.000Z",
-      "category": "ux"
+      "category": "tools"
     },
     {
       "id": "c8b24f89b08bcf30",
@@ -18741,6 +18751,16 @@
       "category": "tools"
     },
     {
+      "id": "238a988a203f52f1",
+      "title": "Adobe reveals major Adobe After Effects 3D enhancements",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYUdUX0tWZnQ0QlpfWjVtN3UtSVVRZHpfZmFNbm1sZGxsbUZqM0I1ZFJmRXB2c0J5ZV8wendoUU1EVzRGZkZNSzJrbDN4Z2dNdHVLY1BCTXJDUm1qeG5vZUdHanplT0lfMTRnWDhBUWFCRjhGSzE5bUZuaDJSQnExdWs1aktOWDJKS2VzTA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPYUdUX0tWZnQ0QlpfWjVtN3UtSVVRZHpfZmFNbm1sZGxsbUZqM0I1ZFJmRXB2c0J5ZV8wendoUU1EVzRGZkZNSzJrbDN4Z2dNdHVLY1BCTXJDUm1qeG5vZUdHanplT0lfMTRnWDhBUWFCRjhGSzE5bUZuaDJSQnExdWs1aktOWDJKS2VzTA?oc=5\" target=\"_blank\">Adobe reveals maj",
+      "source": "IT Brief Australia",
+      "beat": "AI Motion Design",
+      "publishedDate": "2024-09-11T07:00:00.000Z",
+      "category": "tools"
+    },
+    {
       "id": "4489e2114eb01fc0",
       "title": "Adobe After Effects gets a blitz of new 3D motion design upgrades",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vcWJ0dHA1eXFHNjR3TldMUDZnV0c4TTVoczk3bnpZUTRid1VNOEdvLUgwUTR3UkNndVZHMGVqRUFxOEhWWWlpYjJBZDVWdHBXLVRwWGhib3djOWlralJ6ZFQySllDUVZXN2I4MVhCTTlOQmhRMDJld2Zod0dhdlE?oc=5",
@@ -18829,16 +18849,6 @@
       "beat": "Stable Diffusion",
       "publishedDate": "2024-08-26T07:00:00.000Z",
       "category": "tools"
-    },
-    {
-      "id": "25abe2ca3e6a0cf5",
-      "title": "8 Best Free AI Graphic Design Tools You Can Use on Your Web Browser",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TTjNTcXpyaUk1WEUxYzFkVEdhWTMwUHQ1cVVrNDdMYnlyazZEelNiLWNEU25fWTJoSmVkb3A5TWF1aTJmVEMxZXU0czB5dHVsclVwT1ZhNTlldVhENDhaLXVPZkozRzhJZ3FVeUdMUQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1TTjNTcXpyaUk1WEUxYzFkVEdhWTMwUHQ1cVVrNDdMYnlyazZEelNiLWNEU25fWTJoSmVkb3A5TWF1aTJmVEMxZXU0czB5dHVsclVwT1ZhNTlldVhENDhaLXVPZkozRzhJZ3FVeUdMUQ?oc=5\" target=\"_blank\">8 Best Free AI Graphic Design Tools You Can Use on Your W",
-      "source": "Guiding Tech",
-      "beat": "Ideogram AI",
-      "publishedDate": "2024-08-23T07:00:00.000Z",
-      "category": "ux"
     },
     {
       "id": "a2e7cab04fb2fc4f",
@@ -19031,16 +19041,6 @@
       "category": "ux"
     },
     {
-      "id": "1e7015e929b0f463",
-      "title": "Choosing the right AI tool: Midjourney vs. Stable Diffusion",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LRlhNdUxad242TFowYXdpUnJyQ1ZwOEtzT1owSUcxRDJZQWVGOTFZcFpNUWZiNmlHMVJFb1gzYkxUbG1TYmx5U1B1dnhZTHN4cFdqSWc5LTV0MmxRakN2WUliMjNZbERoLXFPNU1EajI2V0J6WlE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1LRlhNdUxad242TFowYXdpUnJyQ1ZwOEtzT1owSUcxRDJZQWVGOTFZcFpNUWZiNmlHMVJFb1gzYkxUbG1TYmx5U1B1dnhZTHN4cFdqSWc5LTV0MmxRakN2WUliMjNZbERoLXFPNU1EajI2V0J6WlE?oc=5\" target=\"_blank\">Choosing the right AI tool: Midjourney vs. Stabl",
-      "source": "Parametric Architecture",
-      "beat": "Midjourney Design",
-      "publishedDate": "2024-07-26T07:00:00.000Z",
-      "category": "ux"
-    },
-    {
       "id": "69fdbfa814c56b71",
       "title": "GPTZero Partners with University of Virginia School of Education",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTS10UDJTT0QxbG9YSEJWX05Eb3dMem91Y1J4bnViWmZIUUFmZ3VDM1ltNTFzMU5SMFVXcGFEdGFGcUxLaDFDWU4wRVlNMU1CZXFUdlhEUzJJaGJabzZNeGlVLWNZQ3QtbDZHdXFXQ1VDbU9yVy1GWjVxUFJScTVNU2ljVU5fdnFaTzJDcGpsbkNFdw?oc=5",
@@ -19069,16 +19069,6 @@
       "beat": "Ideogram AI",
       "publishedDate": "2024-07-24T07:00:00.000Z",
       "category": "ui"
-    },
-    {
-      "id": "a4bc16176f89bab3",
-      "title": "Microsoft Designer hands-on: Finally, an AI image creator you'll want to use",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBURHluQXhacVQwZFhRZ2J1R19LdGRYRnMzcWtZcm5uUmFzeDRiMHo1QTQ3MUNpdDZEOXhHODItUXZWSWI0dTVfZ1BnN0RiRnRGdW1tMEROeUJXUnhZWG5hS09kNWxPNFpudEZTUWtPUFF6LUk4R2tOQQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBURHluQXhacVQwZFhRZ2J1R19LdGRYRnMzcWtZcm5uUmFzeDRiMHo1QTQ3MUNpdDZEOXhHODItUXZWSWI0dTVfZ1BnN0RiRnRGdW1tMEROeUJXUnhZWG5hS09kNWxPNFpudEZTUWtPUFF6LUk4R2tOQQ?oc=5\" target=\"_blank\">Microsoft Designer hands-on: Finally, an AI i",
-      "source": "Android Authority",
-      "beat": "Microsoft Designer",
-      "publishedDate": "2024-07-23T07:00:00.000Z",
-      "category": "ux"
     },
     {
       "id": "827a377a31b5d8f3",
@@ -19238,16 +19228,6 @@
       "source": "Tom's Guide",
       "beat": "Pika Labs",
       "publishedDate": "2024-07-13T07:00:00.000Z",
-      "category": "ux"
-    },
-    {
-      "id": "3bf1c0fe4be95f89",
-      "title": "Using Gen AI to process public comments faster",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaEVIcUFPcDlnNEh6N1lkX3VqNHFHTjlZOVRlSDRsXzZ0NTJ0bno0d1ktNEFvTHFMRk5Ba3J3cFR3bDcxNnl2WnhLZS0wZU9IdmZyLTlSMkpwX3BIa1ZXWFhBdEhFLTlKQk15MkdOUVNIbVdMWkQyRnFKWldjNkFrZm0wWWJld2paTWxrZWFn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQaEVIcUFPcDlnNEh6N1lkX3VqNHFHTjlZOVRlSDRsXzZ0NTJ0bno0d1ktNEFvTHFMRk5Ba3J3cFR3bDcxNnl2WnhLZS0wZU9IdmZyLTlSMkpwX3BIa1ZXWFhBdEhFLTlKQk15MkdOUVNIbVdMWkQyRnFKWldjNkFrZm0wWWJld2paTWxrZWFn?oc=5\" target=\"_blank\">Using Gen AI to",
-      "source": "ICF",
-      "beat": "AI Design Feedback",
-      "publishedDate": "2024-07-09T10:02:41.000Z",
       "category": "ux"
     },
     {
@@ -20861,6 +20841,16 @@
       "category": "ux"
     },
     {
+      "id": "8de65db93cca9da2",
+      "title": "Microsoft Designer announces official support for the generative AI DALL-E 3",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVXlrSnFrclJIQTZoZE8tRl90V3pfT3BOalA2X2RzTDZyT2xMSWhLZTk0dXhTVnlHXzNPUWZlZ1ZBeWxPTzItRzVXYmFKYVYwT0tkRlBCbzJ3a3hYbGluTmhEaUtfd016bC16X0VsTWhSZGtrWWNNcWZvTG85cVNuZml0dFpCSHk5VUFicHhtNlVtVUVIOHZpMWZ0V2pvVE9TSFl0WnI1RkM?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVXlrSnFrclJIQTZoZE8tRl90V3pfT3BOalA2X2RzTDZyT2xMSWhLZTk0dXhTVnlHXzNPUWZlZ1ZBeWxPTzItRzVXYmFKYVYwT0tkRlBCbzJ3a3hYbGluTmhEaUtfd016bC16X0VsTWhSZGtrWWNNcWZvTG85cVNuZml0dFpCSHk5VUFicHhtNlVtVUVIOHZpMWZ0V2pvVE9TSFl0WnI1RkM?oc",
+      "source": "Softonic",
+      "beat": "Microsoft Designer",
+      "publishedDate": "2023-11-11T08:00:00.000Z",
+      "category": "ux"
+    },
+    {
       "id": "51ef12dbdf219245",
       "title": "Wix Launches Generative AI Chatbot for Website Building",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeVhHLW5panRrY2VxRmJiMzYxT0xrVThiS3A5QlJSMWRBT0lFOWhDTm5MTi1JNG5wb2YwN0JpaFdMT1hYUlQ3N0FjR1UwOXhGQzlJb2dFNGR0Rk1pRFZ6SHFnUnZlNUhuZ3dISk9KZk1rVUQ5cWUwbFFDU2txZTNLSHB4b05TTTVEMDVfSTZVd0w?oc=5",
@@ -21681,16 +21671,6 @@
       "category": "web"
     },
     {
-      "id": "5351d0f31e432c5f",
-      "title": "Framer AI: Web Design in One Click",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oN00xLWt6VDYzSDBNMTZuNklZTzc3dXRYeXo1QWNnY3BWSU85aDhRaHp2ejlqUkgwd2FGU0Nuam5rMHN1dDhKQ0k2WGRuNVBMTGFyck5YaG9fYWxfNzE0?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oN00xLWt6VDYzSDBNMTZuNklZTzc3dXRYeXo1QWNnY3BWSU85aDhRaHp2ejlqUkgwd2FGU0Nuam5rMHN1dDhKQ0k2WGRuNVBMTGFyck5YaG9fYWxfNzE0?oc=5\" target=\"_blank\">Framer AI: Web Design in One Click</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">디자인 나침반",
-      "source": "디자인 나침반",
-      "beat": "Framer AI",
-      "publishedDate": "2023-06-15T07:00:00.000Z",
-      "category": "tools"
-    },
-    {
       "id": "df6da43eb62a1530",
       "title": "Microsoft PowerPoint - Review 2023",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWT0ttRW9NLTNBemcxQ0tfSFZCMGtxb3dwc2lfQWVtNlZfQmpnMXJoUmlsSEtKejdLTXJwV2pXUTdWVDNTdXRnSDhEMTM4OEpTM2E4TnJ4UjczLXZHZE9kRnU4ZFdKY3NlLWpHcldTclI0UQ?oc=5",
@@ -21709,16 +21689,6 @@
       "beat": "AI Web Design",
       "publishedDate": "2023-06-15T07:00:00.000Z",
       "category": "ux"
-    },
-    {
-      "id": "1a06639a3da406f0",
-      "title": "Adobe Integrates Firefly's AI Abilities into Illustrator",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONGp3WUxQYW1Lc3pvelFPRUJub2JQdUFEZW9wWmVUUWtQeUxRYWJJTFQyU0YzYjIzdjExQVktdnZ1cXFJTE9qX0hZUUoxYlZtb2tIM0JGOURja3Rwa1FabjVKMUF3TlVfQWhtMm8xVG0zNXFjdkpUQWV2eC1rZ3hfT0U0TFo5Zw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxONGp3WUxQYW1Lc3pvelFPRUJub2JQdUFEZW9wWmVUUWtQeUxRYWJJTFQyU0YzYjIzdjExQVktdnZ1cXFJTE9qX0hZUUoxYlZtb2tIM0JGOURja3Rwa1FabjVKMUF3TlVfQWhtMm8xVG0zNXFjdkpUQWV2eC1rZ3hfT0U0TFo5Zw?oc=5\" target=\"_blank\">Adobe Integrates Firefly'",
-      "source": "80 Level",
-      "beat": "Adobe Firefly",
-      "publishedDate": "2023-06-14T07:00:00.000Z",
-      "category": "tools"
     },
     {
       "id": "fa2880e4bb690313",
@@ -21789,16 +21759,6 @@
       "beat": "Stable Diffusion",
       "publishedDate": "2023-05-31T07:00:00.000Z",
       "category": "ui"
-    },
-    {
-      "id": "9f2dff066024ae38",
-      "title": "Creative Director Baris Gencel on AI’s impact on the creative process: ‘From brainstorming to reality’",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNzZXenZ1aEUwamRUSG53RGc5ZzN5UTdqOTJydl84UEJlVTV2V0xfekpOWkV4MldwVWpTdDdaVF9jdVE3RGdCUlM0eXNEdXZpZmhNdHZhRFZ5Y0RsazhTVUU2UXVXS2Q0SWtwbkF6a1JYZWRDZ2RER0pCZWtsRnVxR054eHVPajVaTXlNQjVaRm96SEJkM2hmbzM3X3VJYW9GNy1HTkdpZWVRcDBCUG8yaXhlMHNVVGxoTG8tWUY4Szg5ZHBjZVE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPNzZXenZ1aEUwamRUSG53RGc5ZzN5UTdqOTJydl84UEJlVTV2V0xfekpOWkV4MldwVWpTdDdaVF9jdVE3RGdCUlM0eXNEdXZpZmhNdHZhRFZ5Y0RsazhTVUU2UXVXS2Q0SWtwbkF6a1JYZWRDZ2RER0pCZWtsRnVxR054eHVPajVaTXlNQjVaRm96SEJkM2hmbzM3X3VJYW9GNy1HTkdpZWVRcD",
-      "source": "adobo Magazine",
-      "beat": "Creative AI",
-      "publishedDate": "2023-05-31T07:00:00.000Z",
-      "category": "ux"
     },
     {
       "id": "0ea59820c0470ed4",
@@ -22141,14 +22101,14 @@
       "category": "tools"
     },
     {
-      "id": "a3bdb6f2574b5e3f",
-      "title": "Canva v Adobe: Let the games begin",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYlBvV3V2RFQtWnFyS2ZxOFFWX2xlZ1BjSVlDQm1EQjduUFU0RDZrME1NdkpYT19fOUVfLWUtWHJQOWZfOTdOWlRkREhMOVppSGptVXlNZWZ1NnNCQ0M2YnNLOVhhdmdINlJmZGhfelIydGJOUE1pUFVaZlQ2c2h1RF9PNWowdGhCdjJPQlRGVTdWUQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOYlBvV3V2RFQtWnFyS2ZxOFFWX2xlZ1BjSVlDQm1EQjduUFU0RDZrME1NdkpYT19fOUVfLWUtWHJQOWZfOTdOWlRkREhMOVppSGptVXlNZWZ1NnNCQ0M2YnNLOVhhdmdINlJmZGhfelIydGJOUE1pUFVaZlQ2c2h1RF9PNWowdGhCdjJPQlRGVTdWUQ?oc=5\" target=\"_blank\">Canva v A",
-      "source": "SMH.com.au",
-      "beat": "Canva AI",
-      "publishedDate": "2023-03-26T07:00:00.000Z",
-      "category": "tools"
+      "id": "2ec5cd27fd63137a",
+      "title": "Human-designed ads are more effective than AI-generated ads in customer acquisition: Borzo study",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSWVFOG40am9ONHRXSlc3dTVOajQyTllDYlY5bTN1TGpvRlFPT1BObGdZUGFrU09KNzVONmtUREJGNWtVaVE1R3poN095b0R6VTU1eHJQRGdHWVVkUm00RThFamJKeW9rVHZuSml0T0J6d1VCLVd0Q2JLbmE0TktaNC1UWXRxS0lqMlFla1plY2xHVi1Rc0NhNUlWRzNGQlgzZzdKdVZyNmp6aGVwYlhkMHYtZXpJeGFLdnBuOHM4UTdMV2JuZWdJUThrM3JSbk5EWGh4dDVNSGJWaDdJaVV2YkJzLXoyb2ZfVmFPLUtsOHQ0Q1pqYkszeXlTVdIBgAJBVV95cUxQMHBwZktRWGE5NU9zbGk1ZGkzbDZIZ1dZQTZTLVZtcGxTSnhLVGpjV01uNFpWd1RiN21QOEhLWFdqXzVNQnMtbm44d2wtVWxBSGJpQlNoWXk5WmUzVVE1dkxZV0RaYVE0NG5ZeDhpV2x2Ulp5d0JZcElJenZmOTdFN0E5WUV0eTlGaU1CUFRKVy1ud0FuOEtNaUt2Yk1sMEMyUEgzSU5MdjF5NWdmOTlWVl9QaFpvclYxN0ZEVnJVQVUxMDVscTlPYTF3YjdmYUQ1Uy1GWndJOGZnTDU4QnBlOHdYcjlwMXFrdUY1Mzc3TEtldHRJLTVNcmxPTTdjUEow?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSWVFOG40am9ONHRXSlc3dTVOajQyTllDYlY5bTN1TGpvRlFPT1BObGdZUGFrU09KNzVONmtUREJGNWtVaVE1R3poN095b0R6VTU1eHJQRGdHWVVkUm00RThFamJKeW9rVHZuSml0T0J6d1VCLVd0Q2JLbmE0TktaNC1UWXRxS0lqMlFla1plY2xHVi1Rc0NhNUlWRzNGQlgzZzdKdVZyNmp6aG",
+      "source": "ET BrandEquity",
+      "beat": "AI Marketing Design",
+      "publishedDate": "2023-03-27T07:00:00.000Z",
+      "category": "ux"
     },
     {
       "id": "9e75522cd9fdba1f",
@@ -22301,6 +22261,16 @@
       "category": "ux"
     },
     {
+      "id": "5318541894ff2d0a",
+      "title": "Minimalism: aesthetics of sobriety",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XanVKNEJXTzEzbHJJQXdiQzZqQlJtY2N0SVpVcTRpeGoxT2xmcVN1RkZuTUF0ZEowYlYtNHJ2QjB3MkhZellGSTR1X3JXdHF5eENDc3BmX3Q3bnhxckJtU1B3a3dPZG5jakNCSUl4TXMxajNDN3JF?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9XanVKNEJXTzEzbHJJQXdiQzZqQlJtY2N0SVpVcTRpeGoxT2xmcVN1RkZuTUF0ZEowYlYtNHJ2QjB3MkhZellGSTR1X3JXdHF5eENDc3BmX3Q3bnhxckJtU1B3a3dPZG5jakNCSUl4TXMxajNDN3JF?oc=5\" target=\"_blank\">Minimalism: aesthetics of sobriety</a>&nbsp;&nb",
+      "source": "Grapheine",
+      "beat": "AI Style Guide",
+      "publishedDate": "2023-01-24T08:00:00.000Z",
+      "category": "tools"
+    },
+    {
       "id": "b4e6e70803a1b1ae",
       "title": "‘It’s the opposite of art’: why illustrators are furious about AI",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNakpybHV5anRuV3BTTlVoNGdpSmthWTJpTW9TS2Vqa3ZZVTZGUDEtLVZZc0llOXRqeEF1Y1pJU0h5RDZBMXZ2SmlxdHpoZDM4SUEwMzlCS0MxdkpES3RRX0gxdzhPNkgtRXQ0MzJpLVF1cHA5X3lHNDhOLXZrUldaanlTTjM1ZkVKNmcwUXppWG9IV3FocUR1dTVyOW5VZWd1cDhnQ2NBejUwVVNZRmNCUzFaUlU?oc=5",
@@ -22449,6 +22419,16 @@
       "beat": "Stable Diffusion",
       "publishedDate": "2022-12-02T08:00:00.000Z",
       "category": "ui"
+    },
+    {
+      "id": "770a20f4a0798042",
+      "title": "8 free browser-based 3D modeling software for beginners",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSGVNOWlweHdCdGpDV25keEtqU0xyUFZpYUVCUWR5X0o1Wkd6UzhaRWhxeVQyUTlwTXpHOHlxVXVvTF94NFJXSTBVaXNpb1VJR0xZQ2JTaWlfZjJUODhNcnpFWWRwTG1uVzJTdDdCTXNrT3AxWFZ5UUdRbDF2dGxlRGNkaUFGMkNndUZxVVduWUtpUFoyX2xN?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOSGVNOWlweHdCdGpDV25keEtqU0xyUFZpYUVCUWR5X0o1Wkd6UzhaRWhxeVQyUTlwTXpHOHlxVXVvTF94NFJXSTBVaXNpb1VJR0xZQ2JTaWlfZjJUODhNcnpFWWRwTG1uVzJTdDdCTXNrT3AxWFZ5UUdRbDF2dGxlRGNkaUFGMkNndUZxVVduWUtpUFoyX2xN?oc=5\" target=\"_blank\">8 f",
+      "source": "Parametric Architecture",
+      "beat": "Spline 3D AI",
+      "publishedDate": "2022-11-22T08:00:00.000Z",
+      "category": "ux"
     },
     {
       "id": "d204cff41218b2e6",
@@ -22601,16 +22581,6 @@
       "category": "ux"
     },
     {
-      "id": "affd141ce8cc5089",
-      "title": "Artyficial intelligence: what does creative AI mean for marketers?",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZDJDUE9walBSNGtLVWhoQzJkdTFzZ3NnS2thNG55Q0R3MnBJdGN3Wl9aUEZtR1RQaU9GUXRBMnFnTUxIWnlQTjQwdEZZUXVJNi1abm05X2xwNlZmdWdlc1F1VldySXpDRkhSQzZVYTVudTA2eWxMeWdyXzB3S3o3NnZXMXFGZENFSGZwODZhWWhRR2k0aTFDMk5kRzdjcE41MTYzTWhfUktkdw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZDJDUE9walBSNGtLVWhoQzJkdTFzZ3NnS2thNG55Q0R3MnBJdGN3Wl9aUEZtR1RQaU9GUXRBMnFnTUxIWnlQTjQwdEZZUXVJNi1abm05X2xwNlZmdWdlc1F1VldySXpDRkhSQzZVYTVudTA2eWxMeWdyXzB3S3o3NnZXMXFGZENFSGZwODZhWWhRR2k0aTFDMk5kRzdjcE41MTYzTWhfUktkdw",
-      "source": "raconteur.net",
-      "beat": "DALL-E Design",
-      "publishedDate": "2022-10-11T07:00:00.000Z",
-      "category": "ux"
-    },
-    {
       "id": "d7fa1f7a255b1f29",
       "title": "DALL-E 2 access is now open to everyone, and that's kind of terrifying",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aUjNZaVlRMjNzWkgxUkM0dFdqLXI0UDRoVjJ6SHlqemV3ODVLN2VzSkxLMDR6X0RjMzhfaGhyYS0wX2lNX25lX0tSOFBlVFQ0T1Bhd1ZTR1lWdmhSRjhlS1VCRVNPNEVjU2gw?oc=5",
@@ -22728,6 +22698,16 @@
       "source": "Fast Company",
       "beat": "DALL-E Design",
       "publishedDate": "2022-08-31T07:00:00.000Z",
+      "category": "ux"
+    },
+    {
+      "id": "be819d3c8c36f3db",
+      "title": "A giraffe doing yoga? AI model transforms words into visualizations.",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOem1pZlNsc0hfUnpKR2ExTU96NklJQnZnX1ZnTHNmZHlWb0JtclZUdDNldGxReE13NnJDN2ppem8wV0haY01uVlhQVHloZGFsLTRaRXg5a2FqN2FyYVB6RndUUkRDVG1aNWtpOUVaMWJhREVwUTZDZEZidXpBRVk3NGxWcGMtaXc5a1lTOVl0UzFvU2hDM1RwTHpIbDNUVFduV29GMGxKSkM3UTR2OHlUVHdiTQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOem1pZlNsc0hfUnpKR2ExTU96NklJQnZnX1ZnTHNmZHlWb0JtclZUdDNldGxReE13NnJDN2ppem8wV0haY01uVlhQVHloZGFsLTRaRXg5a2FqN2FyYVB6RndUUkRDVG1aNWtpOUVaMWJhREVwUTZDZEZidXpBRVk3NGxWcGMtaXc5a1lTOVl0UzFvU2hDM1RwTHpIbDNUVFduV29GMGxKSkM3UT",
+      "source": "marketplace.org",
+      "beat": "DALL-E Design",
+      "publishedDate": "2022-08-22T07:00:00.000Z",
       "category": "ux"
     },
     {
@@ -22851,16 +22831,6 @@
       "category": "ui"
     },
     {
-      "id": "219909c4f0a39d00",
-      "title": "How much should graphic designers worry about DALL-E 2?",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVVp0ZjU3VDlMM0lTUXJwc3ZTZ29fYzdNSWlYTnV1T2N5c0lJWWVJclFnWkJSWHA5THVrSGFWMVNYWXE0UGpKUEJUWVJrMHdac3E3SmFrRnJUMkJXclk4ckRrOVFfZnRJeUxTYlExaXhybjFRN3hwa1pXQU5Ec1Utbm50WWdOWVY4VVAtdzZOUDY2NHBUNkp6MVN1UEZXTkk1SUhQa2Jn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPVVp0ZjU3VDlMM0lTUXJwc3ZTZ29fYzdNSWlYTnV1T2N5c0lJWWVJclFnWkJSWHA5THVrSGFWMVNYWXE0UGpKUEJUWVJrMHdac3E3SmFrRnJUMkJXclk4ckRrOVFfZnRJeUxTYlExaXhybjFRN3hwa1pXQU5Ec1Utbm50WWdOWVY4VVAtdzZOUDY2NHBUNkp6MVN1UEZXTkk1SUhQa2Jn?oc=5\"",
-      "source": "Marketing Brew",
-      "beat": "AI Marketing Design",
-      "publishedDate": "2022-07-19T07:00:00.000Z",
-      "category": "ux"
-    },
-    {
       "id": "2bb8123104aaffa7",
       "title": "How artists express themselves with DALL-E 2 - OpenAI shows examples",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMXpjVEpHaDZLLTBtZEhtUks4bkhXRkZYZVNNNlpsVlpwbUNUZXFMTlhhOVI5ei05WFV0OUtzYmJtWlJsTXZVakdXbzNwNXpjQ0xyanNrelhXamJKbFVpOTJZZDM3YVMxN0hickFVMDh5NUJvRWJQTkt6VzZfcnl2b3oxSE51SndvWjdVTnpOOFZPM280Mmc?oc=5",
@@ -22879,16 +22849,6 @@
       "beat": "DALL-E Design",
       "publishedDate": "2022-07-18T07:00:00.000Z",
       "category": "ai-tools"
-    },
-    {
-      "id": "ca4f3e5faac47965",
-      "title": "Celus, which uses AI to automate circuit board design, raises $25.6M",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbEw3MTl5aU5UVWpZb1dORnZvUF93QXNNOTY0VlhEeUl4NWZjQUxnYWRQbWtUdzQzd25RdVE0bTIwa0VDMWp5TEszNF9nb2cwQ3dDZUx1Tk9oUG5TaHFnSFJDZ0NsOXZOUDNGV2xnVE9rcHpHeWpGUlV1ODA3b2lOZ3VLWUhXblZ0dUM1aHhkOC12R2E2N19Edkg4bkxqWm1FQmc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQbEw3MTl5aU5UVWpZb1dORnZvUF93QXNNOTY0VlhEeUl4NWZjQUxnYWRQbWtUdzQzd25RdVE0bTIwa0VDMWp5TEszNF9nb2cwQ3dDZUx1Tk9oUG5TaHFnSFJDZ0NsOXZOUDNGV2xnVE9rcHpHeWpGUlV1ODA3b2lOZ3VLWUhXblZ0dUM1aHhkOC12R2E2N19Edkg4bkxqWm1FQmc?oc=5\" targ",
-      "source": "TechCrunch",
-      "beat": "AI Design Systems",
-      "publishedDate": "2022-07-06T07:00:00.000Z",
-      "category": "tools"
     },
     {
       "id": "d8232b35f35a0807",
@@ -22961,16 +22921,6 @@
       "category": "ux"
     },
     {
-      "id": "04e1b69b00db5e6a",
-      "title": "Microsoft backs $37m round of US-, Malaysia-based motion graphics firm",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR0p6dFJscjNHRTJjTWFVekJTcGdUNHBIY2tYUlhCelk2T0hSVFcwUXdVd0pvMjJJdE1TZVllcHZMUTBrRk9QRnpxVTNITUh6a2lBVGxQalB1dkswS3k0MUU2aWZfSDZETG44ellpTG9kRHdrTF9rNHc5VXpmUWZNcFFfNTdIeUFxaFFUandn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNR0p6dFJscjNHRTJjTWFVekJTcGdUNHBIY2tYUlhCelk2T0hSVFcwUXdVd0pvMjJJdE1TZVllcHZMUTBrRk9QRnpxVTNITUh6a2lBVGxQalB1dkswS3k0MUU2aWZfSDZETG44ellpTG9kRHdrTF9rNHc5VXpmUWZNcFFfNTdIeUFxaFFUandn?oc=5\" target=\"_blank\">Microsoft backs",
-      "source": "Tech in Asia",
-      "beat": "Lottie AI",
-      "publishedDate": "2022-05-04T07:00:00.000Z",
-      "category": "ux"
-    },
-    {
       "id": "e0ea227c10d0bfdf",
       "title": "LottieFiles raises $37M Series B to make the animation format even more ubiquitous",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQnFVbFdMOUxvSjdHTV9LdzVzM05odlFOTXJDeXpKNERUemdPaEoyVGNSeDJqcGQzRk56TWtaQ2VrMTJSY05nTDdVUWY4RmxtNkdQTVhBbDVqb0lFaFdTWmFibG5lSmk1RWh2RV9wTDRTZXRodWRyOVNweWEyVFctNnYyVFAzd3hfeWYzd0QtWkVxbm9NWE50dURhaXNVNHZtbXVQa2JQRlE?oc=5",
@@ -22978,6 +22928,16 @@
       "source": "TechCrunch",
       "beat": "Lottie AI",
       "publishedDate": "2022-05-03T07:00:00.000Z",
+      "category": "ux"
+    },
+    {
+      "id": "3cf21a259fe745b5",
+      "title": "London’s LottieLab raises €3.7 million to upgrade the GIF with its next generation animation tool",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdHZXZG9zRDZXWmp2RnI1Yy1LeHFKenVrcUg4M2daelR5STFWcll0S21JUkQ4S2I4Y3h4eEt5TWFDODJad0s1TEV0V2RBN0VjbWNObGZWLUJHeG55MzVXcExOZ3FLeUQ4T3dvUzQ3YjdTVjFZOUYwTFR0R3M5b2ROeEY2UzJJNVFvR3dVMG9RYkdJMk15MnhlWFdad3Z5cDNRY3VrSlpnTlBDdlRSckVTUlREUnhhYkc3WkFLSk5jSFR5R1liMDN2eEhNQ08tQQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPdHZXZG9zRDZXWmp2RnI1Yy1LeHFKenVrcUg4M2daelR5STFWcll0S21JUkQ4S2I4Y3h4eEt5TWFDODJad0s1TEV0V2RBN0VjbWNObGZWLUJHeG55MzVXcExOZ3FLeUQ4T3dvUzQ3YjdTVjFZOUYwTFR0R3M5b2ROeEY2UzJJNVFvR3dVMG9RYkdJMk15MnhlWFdad3Z5cDNRY3VrSlpnTlBDdl",
+      "source": "EU-Startups",
+      "beat": "Lottie AI",
+      "publishedDate": "2022-04-27T07:00:00.000Z",
       "category": "ux"
     },
     {
@@ -23059,16 +23019,6 @@
       "beat": "AI Color Design",
       "publishedDate": "2022-02-11T08:00:00.000Z",
       "category": "ux"
-    },
-    {
-      "id": "9a028a10d5133513",
-      "title": "Download Maxon’s free Cineware for Unreal plugin",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTmotMnp1Zm1zWlB1a1lRMDJFLXZvZWVhVGxtVDNyOXZKU1pIRFFHalVGM1kxdGxaZHFDZzhob2J5UTdxYkEzS2FCcmV2ODhabTRVZzJDZDNpTXozV181bThWbVhKYjhuUDlRdGhTWXVHSndfRHkzb1UwaHN2b3BQLUhoMnpjdWhFVUE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOTmotMnp1Zm1zWlB1a1lRMDJFLXZvZWVhVGxtVDNyOXZKU1pIRFFHalVGM1kxdGxaZHFDZzhob2J5UTdxYkEzS2FCcmV2ODhabTRVZzJDZDNpTXozV181bThWbVhKYjhuUDlRdGhTWXVHSndfRHkzb1UwaHN2b3BQLUhoMnpjdWhFVUE?oc=5\" target=\"_blank\">Download Maxon’s fre",
-      "source": "CG Channel",
-      "beat": "AI Motion Design",
-      "publishedDate": "2021-12-03T08:00:00.000Z",
-      "category": "tools"
     },
     {
       "id": "e4c40129eab68b87",
@@ -23281,16 +23231,6 @@
       "category": "tools"
     },
     {
-      "id": "deeb8a572994f37a",
-      "title": "This company makes content production easier with AI: Q&amp;A with Designs.ai CEO Warren Leow",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN3R2ajcwOEVzVWJfaDZ4eDRyclF6eUNITkdrM1BpQlJOVVJhQW1GQXFPUXVISzRMVXVZbU9RZjVtWnhNMl94OThCSV9XMUhwOVk1bzZoMWFFNkVjbVhITWhxUTRvZmpSZUpHdG9SbmFXMHRNYkN0TGN6RkRpS3RmQndTcUlHc0I3Tl90X2ZZcXJpYW9VTExkT3dzaTUzNjNNNzZDMFNGeWtZYUHSAbABQVVfeXFMTU0tTDJqOFQ0UHNQcFFzZzZhOXo2cU5RNDk5ZmVYcWhSeGVjck9FVXBwb1NrNGRReFA5NURjR3dURTVTRmIyOVFkZWdXQW1tbHI0VzJqTmpDN3NzYlZoNlRDRU92QlpCcVN1WmxxNDVDREpwZW9ELU92eGFxdEZHWXBlQVB3c1F0Zi01b0ZoRHRRQ2tST0IzLWEwbGxJVUdGeXpTY3BnQmRVMFRIVjQ3UUs?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN3R2ajcwOEVzVWJfaDZ4eDRyclF6eUNITkdrM1BpQlJOVVJhQW1GQXFPUXVISzRMVXVZbU9RZjVtWnhNMl94OThCSV9XMUhwOVk1bzZoMWFFNkVjbVhITWhxUTRvZmpSZUpHdG9SbmFXMHRNYkN0TGN6RkRpS3RmQndTcUlHc0I3Tl90X2ZZcXJpYW9VTExkT3dzaTUzNjNNNzZDMFNGeWtZYU",
-      "source": "KrASIA",
-      "beat": "Adobe Stitch",
-      "publishedDate": "2020-11-16T08:00:00.000Z",
-      "category": "tools"
-    },
-    {
       "id": "3264d124ee266c26",
       "title": "This Logo Generator Uses AI to Create Random Images",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX1lZUHpQLU9FbjI0M2xLWnlBeUVNa3lMU0ZZNU5xLVNld2xJdFVWdXZkcmdrRE1yQW9ha2Y0SGFPUW5uejg2Wl8tZ1A5ZXNiNXZnMHhfeXB0ZUFnOFU4dWd0MWlMXzY4eEhCTG9zS1ctVE9Xb2xiV0JBMnNkdmVDeDdxUFFBNU55bHpFc3hrcWtqYjR4eFlib3BNYl9FN002bVJz?oc=5",
@@ -23309,16 +23249,6 @@
       "beat": "Sketch AI",
       "publishedDate": "2020-10-05T07:00:00.000Z",
       "category": "tools"
-    },
-    {
-      "id": "3366721bcb5373c0",
-      "title": "Red Giant ships Universe 3.3",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wMmdvakVBNkg0Z0QteVBwaVluQndrajVOeFh4QWNTV2lLS3JzY1pSMGoxMW02Y1dkU0dvMmRpcTZrcE5iUVNfNHYyTjVCTjEtTEQycU1COFVXN2N5NU1JOHRKSEZ4Mk1SYlp4cnVXaGw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE0wMmdvakVBNkg0Z0QteVBwaVluQndrajVOeFh4QWNTV2lLS3JzY1pSMGoxMW02Y1dkU0dvMmRpcTZrcE5iUVNfNHYyTjVCTjEtTEQycU1COFVXN2N5NU1JOHRKSEZ4Mk1SYlp4cnVXaGw?oc=5\" target=\"_blank\">Red Giant ships Universe 3.3</a>&nbsp;&nbsp;<font color=",
-      "source": "CG Channel",
-      "beat": "AI Motion Design",
-      "publishedDate": "2020-08-19T07:00:00.000Z",
-      "category": "ui"
     },
     {
       "id": "10479487d99ca607",
@@ -23381,6 +23311,26 @@
       "category": "tools"
     },
     {
+      "id": "a4adab3d21df624d",
+      "title": "10 Best Website Builders for Authors and Writers in 2026",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zbUxnblFJbksxVl9hd1cyQzJXQTd6a0JXdGQ4dHpTWm5qQnl4eVJ6RU91QTVSLTBMWVYzNWZUaVZDMzNEVmt6SHRxSjFxYWp0cm15MDlZQUVEZzRFaXYtMW03cVVHMENiUzZiVXJYSGNuelVXc0RDTw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1zbUxnblFJbksxVl9hd1cyQzJXQTd6a0JXdGQ4dHpTWm5qQnl4eVJ6RU91QTVSLTBMWVYzNWZUaVZDMzNEVmt6SHRxSjFxYWp0cm15MDlZQUVEZzRFaXYtMW03cVVHMENiUzZiVXJYSGNuelVXc0RDTw?oc=5\" target=\"_blank\">10 Best Website Builders for Authors and Writ",
+      "source": "Website Planet",
+      "beat": "AI Web Design",
+      "publishedDate": "2020-01-15T08:00:00.000Z",
+      "category": "ux"
+    },
+    {
+      "id": "1da61c76b0c73ea6",
+      "title": "Our Top Infographics of 2019",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhRU1iVFRLcGZrZXlMWml4dFNXQ0RJMmx2QjdYMFZXUmhLVEMydHl3Y3Q0aGJyc3E4aktpYnZWdTN3WDgxQjZwSmdjZGhzT3MwbmNUWXNiYl8zdlFpeWF0LWpwOThTaGlyX2NtVGVjRQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBhRU1iVFRLcGZrZXlMWml4dFNXQ0RJMmx2QjdYMFZXUmhLVEMydHl3Y3Q0aGJyc3E4aktpYnZWdTN3WDgxQjZwSmdjZGhzT3MwbmNUWXNiYl8zdlFpeWF0LWpwOThTaGlyX2NtVGVjRQ?oc=5\" target=\"_blank\">Our Top Infographics of 2019</a>&nbsp;&nbsp;<font color=\"",
+      "source": "Visual Capitalist",
+      "beat": "AI Data Viz",
+      "publishedDate": "2019-12-19T08:00:00.000Z",
+      "category": "ui"
+    },
+    {
       "id": "f483bbfeb98c1986",
       "title": "41 Usability Testing Tools For Researchers &amp; UI/UX-ers",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CM0U3emNTVnN1bkZhbXp5amYzVTNaRTZ2Vm8zbm1pRFdrTzJuekRpZzlfc2RWbmhEa0Y3Z2ItU1JHWElqR2ZqUFlkTnhDT0V5VE1vT1VGamFRVEd4T1NXck4wR21abVJNYmRlaGNNdllxdw?oc=5",
@@ -23388,16 +23338,6 @@
       "source": "Rev",
       "beat": "AI UX Research",
       "publishedDate": "2019-11-17T08:00:00.000Z",
-      "category": "ux"
-    },
-    {
-      "id": "fe5b3cbd9e15d32d",
-      "title": "Infographic: Visualizing the World of Sales Technology",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LX2xFamJwbWQzb2ZNUXNvY2t1MU13YkcxUFNnd2RnZlZ0QkpiYVBweFByRHJfZTZhZm5VU3VxN19TU0FFWjg4RXk2RTBELUtxbm5ndFU1TkNXMnZ2OXBBd1FfV2ZUWjl1QWpPS0RJQWc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9LX2xFamJwbWQzb2ZNUXNvY2t1MU13YkcxUFNnd2RnZlZ0QkpiYVBweFByRHJfZTZhZm5VU3VxN19TU0FFWjg4RXk2RTBELUtxbm5ndFU1TkNXMnZ2OXBBd1FfV2ZUWjl1QWpPS0RJQWc?oc=5\" target=\"_blank\">Infographic: Visualizing the World of Sales Technology</",
-      "source": "Visual Capitalist",
-      "beat": "AI Data Viz",
-      "publishedDate": "2019-08-06T07:00:00.000Z",
       "category": "ux"
     },
     {
@@ -23449,6 +23389,16 @@
       "beat": "AI Data Viz",
       "publishedDate": "2019-04-15T07:00:00.000Z",
       "category": "ai-tools"
+    },
+    {
+      "id": "95ab2d1a578c5ed0",
+      "title": "5 cool CSS Grid generators",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tTzdjdlJ1ellGRVJBM3VuRjZuaVllQjFuWC1DLXBYaVBIWjlnWDNEbGJ0ZzVzdjROenR4emt4V083eGpsbnhFSGdHeVduM3RHN29kVHdra1VVVVIzamhuT0JLVW1XZjNDOTJyQldoN3didw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9tTzdjdlJ1ellGRVJBM3VuRjZuaVllQjFuWC1DLXBYaVBIWjlnWDNEbGJ0ZzVzdjROenR4emt4V083eGpsbnhFSGdHeVduM3RHN29kVHdra1VVVVIzamhuT0JLVW1XZjNDOTJyQldoN3didw?oc=5\" target=\"_blank\">5 cool CSS Grid generators</a>&nbsp;&nbsp;<font color",
+      "source": "Creative Bloq",
+      "beat": "AI CSS Generation",
+      "publishedDate": "2019-04-03T07:00:00.000Z",
+      "category": "ui"
     },
     {
       "id": "065cfc3f9471a2ca",
@@ -23608,6 +23558,16 @@
       "source": "All3DP",
       "beat": "Sketch AI",
       "publishedDate": "2018-02-17T19:57:05.000Z",
+      "category": "tools"
+    },
+    {
+      "id": "cb50b80683926810",
+      "title": "Controversial Dubai Frame opens to the public almost a decade after it was first designed",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdi1FeEhpMmxNSE1fWGpvMER4dkNwLXh2S3hWeHpDdWV1RFdZOFNHSW5aU3V2cUp0NGg5N3RlTUZrNktJeWNDYzk3a2d4Smh2c1owYUxpMW54VkdQMUdLbGNnQUtHVzRwVHJyczJLVFVDQmlfU0F1MFhFRzg5NmFzTlk3UEhZQlFUZEU3dzViV2c1b0dPX0tkNzQ5eW40cXlmOWFQZ0lNam5uanJFcEJjM01mblRjenZoS2xGZDZCbUJQcVBWYTd0YksyWmRaSG8?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPdi1FeEhpMmxNSE1fWGpvMER4dkNwLXh2S3hWeHpDdWV1RFdZOFNHSW5aU3V2cUp0NGg5N3RlTUZrNktJeWNDYzk3a2d4Smh2c1owYUxpMW54VkdQMUdLbGNnQUtHVzRwVHJyczJLVFVDQmlfU0F1MFhFRzg5NmFzTlk3UEhZQlFUZEU3dzViV2c1b0dPX0tkNzQ5eW40cXlmOWFQZ0lNam5uan",
+      "source": "Archinect",
+      "beat": "Framer AI",
+      "publishedDate": "2018-01-02T08:00:00.000Z",
       "category": "tools"
     },
     {
@@ -23861,8 +23821,8 @@
       "category": "ux"
     }
   ],
-  "total": 2386,
+  "total": 2382,
   "beats": 51,
-  "fetchedAt": "2026-12-06T17:52:12.379Z",
-  "durationMs": 799
+  "fetchedAt": "2026-12-07T00:13:26.022Z",
+  "durationMs": 616
 }
